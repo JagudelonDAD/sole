@@ -10,7 +10,7 @@ export const ORGANIZACION = {
   name: SITE.name,
   alternateName: "Grupo Sole Consultoría Ambiental",
   description:
-    "Consultoría e ingeniería ambiental en Colombia: permisos ambientales, licenciamiento, planes de manejo, informes de cumplimiento ambiental (ICA) y due diligence ambiental.",
+    "Environmental due diligence para hidrocarburos y generación eléctrica, licenciamiento y cumplimiento ambiental ante la ANLA y las CAR, y calentadores solares de agua en Colombia.",
   url: `${SITE.url}/`,
   logo: `${SITE.url}/wp-content/uploads/2024/02/cropped-grupo-sole-panda.png`,
   image: `${SITE.url}/assets/img/og-grupo-sole.png`,
@@ -154,6 +154,31 @@ function schemaGraph(page) {
 export function render(page) {
   const url = SITE.url + page.path;
   const ogImage = page.ogImage || `${SITE.url}/assets/img/og-grupo-sole.png`;
+  // Página con plantilla propia (portada): solo se le inserta la cabecera SEO.
+  if (page.plantilla) {
+    const seo = `<title>${esc(page.title)}</title>
+<meta name="description" content="${esc(page.description)}">
+${page.noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
+${page.noindex ? "" : `<link rel="canonical" href="${url}">`}
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Grupo Sole · Consultoría Ambiental">
+<meta property="og:type" content="${page.ogType || "website"}">
+<meta property="og:title" content="${esc(page.ogTitle || page.title)}">
+<meta property="og:description" content="${esc(page.description)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${ogImage}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15172B">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/sole-ola.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">${schemaGraph(page)}</script>
+<!-- Etiqueta de Google (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.gtag}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("set","linker",{"domains":["gruposole.com.co"]});gtag("config","${SITE.gtag}");</script>`;
+    return page.plantilla.replace("<!--SEO-->", () => seo).replaceAll("{{ANIO}}", String(new Date().getFullYear()));
+  }
   return `<!doctype html>
 <html lang="es-CO">
 <head>

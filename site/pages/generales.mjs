@@ -164,8 +164,7 @@ export const contacto = {
   </form>
   <aside>
     <ul class="contact-ch">
-      <li><span class="mono">WhatsApp · consultoría</span><a href="${wa("Hola, quiero hablar con Grupo Sole sobre un tema ambiental.")}" target="_blank" rel="noopener" data-wa="contacto">${SITE.waLabel}</a></li>
-      <li><span class="mono">WhatsApp · calentadores solares</span><a href="${wa("Hola, quiero información sobre calentadores solares.", SITE.waSolar)}" target="_blank" rel="noopener" data-wa="contacto-solar">${SITE.waSolarLabel}</a></li>
+      <li><span class="mono">WhatsApp</span><a href="${wa("Hola, quiero hablar con Grupo Sole sobre un tema ambiental.")}" target="_blank" rel="noopener" data-wa="contacto">${SITE.waLabel}</a></li>
       <li><span class="mono">Cobertura</span><span style="font:500 1.3rem var(--serif)">Colombia</span></li>
     </ul>
     <p class="form-note" style="margin-top:18px">¿Aún no sabes qué necesitas? Prueba el <a href="/diagnostico-ambiental/">autodiagnóstico ambiental</a>.</p>

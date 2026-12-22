@@ -11,8 +11,8 @@ export const SITE = {
   wa: "573202336372",
   waLabel: "320 233 6372",
   // WhatsApp de ventas de calentadores (botones "Comprar ahora" del sitio original)
-  waSolar: "573108893614",
-  waSolarLabel: "310 889 3614",
+  waSolar: "573202336372",
+  waSolarLabel: "320 233 6372",
 };
 
 const IMGS = JSON.parse(readFileSync(new URL("../imagenes.json", import.meta.url)));
