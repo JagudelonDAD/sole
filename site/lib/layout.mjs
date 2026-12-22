@@ -13,7 +13,7 @@ export const ORGANIZACION = {
     "Environmental due diligence para hidrocarburos y generación eléctrica, licenciamiento y cumplimiento ambiental ante la ANLA y las CAR, y calentadores solares de agua en Colombia.",
   url: `${SITE.url}/`,
   logo: `${SITE.url}/wp-content/uploads/2024/02/cropped-grupo-sole-panda.png`,
-  image: `${SITE.url}/assets/img/og-grupo-sole.png`,
+  image: `${SITE.url}/assets/img/og-grupo-sole-v2.jpg`,
   telephone: "+57 320 233 6372",
   areaServed: { "@type": "Country", name: "Colombia" },
   knowsAbout: [
@@ -153,7 +153,7 @@ function schemaGraph(page) {
 
 export function render(page) {
   const url = SITE.url + page.path;
-  const ogImage = page.ogImage || `${SITE.url}/assets/img/og-grupo-sole.png`;
+  const ogImage = page.ogImage || `${SITE.url}/assets/img/og-grupo-sole-v2.jpg`;
   // Página con plantilla propia (portada): solo se le inserta la cabecera SEO.
   if (page.plantilla) {
     const seo = `<title>${esc(page.title)}</title>
@@ -167,6 +167,8 @@ ${page.noindex ? "" : `<link rel="canonical" href="${url}">`}
 <meta property="og:description" content="${esc(page.description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${ogImage}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#15172B">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -195,6 +197,8 @@ ${page.noindex ? "" : `<link rel="canonical" href="${url}">`}
 <meta property="og:description" content="${esc(page.description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${ogImage}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13201a">
 <link rel="icon" href="/favicon.ico" sizes="any">
