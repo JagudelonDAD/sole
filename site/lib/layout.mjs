@@ -1,6 +1,7 @@
 // Plantilla común: <head>, encabezado con menú, pie de página y datos estructurados.
 import { SITE, esc, icon, wa, waButton } from "./base.mjs";
 import { LINEAS, servicio } from "../content/servicios.mjs";
+import { PRODUCTOS } from "../content/productos.mjs";
 
 const ORG_ID = `${SITE.url}/#organizacion`;
 
@@ -40,32 +41,34 @@ function header(path) {
     path === p || (p !== "/" && path.startsWith(p) && !(p === "/sectores/" && path.startsWith("/sectores/hidrocarburos/"))) ? ' aria-current="page"' : "";
   return `<a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="topbar"><div class="wrap topbar-in">
-  <span class="mono">Consultoría e ingeniería ambiental · Colombia</span>
-  <span class="mono topbar-auth">ANLA · CAR · Autoridades ambientales urbanas</span>
+  <span class="mono">Productos para el desarrollo sostenible y consultoría ambiental</span>
   <a class="mono" href="${wa("Hola, quiero hablar con Grupo Sole sobre un tema ambiental.")}" target="_blank" rel="noopener" data-wa="topbar">WhatsApp ${SITE.waLabel}</a>
 </div></div>
 <header class="site-header" data-header>
   <div class="wrap header-in">
-    <a class="brand" href="/" aria-label="Grupo Sole — Consultoría Ambiental, inicio">
+    <a class="brand" href="/" aria-label="Grupo Sole, inicio">
       <img src="/assets/img/sole-panda.webp" alt="" width="161" height="192" class="brand-mark">
-      <span class="brand-text"><img src="/assets/img/sole-wordmark.webp" alt="Sole" width="336" height="96" class="brand-word"><span class="brand-tag">Consultoría Ambiental</span></span>
+      <span class="brand-text"><img src="/assets/img/sole-wordmark.webp" alt="Sole" width="336" height="96" class="brand-word"><span class="brand-tag">Construcción Sostenible</span></span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" data-nav-toggle>${icon.menu}<span>Menú</span></button>
     <nav id="nav" class="nav" aria-label="Principal">
       <ul class="nav-list">
         <li class="has-mega">
-          <a href="/servicios/"${activo("/servicios/")} class="nav-link" data-mega-trigger>Servicios</a>
+          <a href="/#productos" class="nav-link" data-mega-trigger>Productos sostenibles</a>
+          <div class="mega"><div class="mega-in mega-prod">${PRODUCTOS.map(
+            (p, i) => `<a class="mega-p${i ? "" : " mega-p-star"}" href="${p.href}"><strong>${esc(p.nombre)}</strong><span>${esc(p.corto)}</span></a>`
+          ).join("")}</div></div>
+        </li>
+        <li><a class="nav-link" href="/calentadores-de-agua-solares/"${activo("/calentadores-de-agua-solares/")}>Calentadores solares</a></li>
+        <li class="has-mega">
+          <a href="/servicios/"${activo("/servicios/")} class="nav-link" data-mega-trigger>Consultoría ambiental</a>
           <div class="mega"><div class="mega-in">${navServicios()}
-            <div class="mega-note"><p class="mono">¿No sabes por dónde empezar?</p><p>Responde 8 preguntas y te decimos qué obligaciones podrías tener pendientes.</p><a href="/diagnostico-ambiental/" class="text-link">Hacer el autodiagnóstico ${icon.arrow}</a></div>
+            <div class="mega-note"><p><strong>Environmental Due Diligence</strong></p><p>Organizamos tu expediente ANLA y definimos qué debes cumplir.</p><a href="/servicios/asesoria-auditoria/due-diligence-ambiental/" class="text-link">Ver el servicio ${icon.arrow}</a></div>
           </div></div>
         </li>
-        <li><a class="nav-link" href="/sectores/"${activo("/sectores/")}>Sectores</a></li>
-        <li><a class="nav-link" href="/sectores/hidrocarburos/"${activo("/sectores/hidrocarburos/")}>Hidrocarburos</a></li>
-        <li><a class="nav-link" href="/recursos/"${activo("/recursos/")}>Recursos</a></li>
         <li><a class="nav-link" href="/nosotros/"${activo("/nosotros/")}>Nosotros</a></li>
-        <li><a class="nav-link" href="/contacto/"${activo("/contacto/")}>Contacto</a></li>
       </ul>
-      <a class="btn btn-ink nav-cta" href="/diagnostico-ambiental/"><span>Diagnóstico gratuito</span>${icon.arrow}</a>
+      <a class="btn btn-ink nav-cta" href="/contacto/"><span>Contacto</span>${icon.arrow}</a>
     </nav>
   </div>
 </header>`;
@@ -80,29 +83,26 @@ function footer() {
       <div class="f-brand">
         <a class="brand brand-inv" href="/" aria-label="Grupo Sole, inicio">
           <img src="/assets/img/sole-panda-blanco.webp" alt="" width="161" height="192" class="brand-mark">
-          <span class="brand-text"><img src="/assets/img/sole-wordmark-blanco.webp" alt="Sole" width="334" height="96" class="brand-word"><span class="brand-tag">Consultoría Ambiental</span></span>
+          <span class="brand-text"><img src="/assets/img/sole-wordmark-blanco.webp" alt="Sole" width="334" height="96" class="brand-word"><span class="brand-tag">Construcción Sostenible</span></span>
         </a>
-        <p class="f-claim">Permisos, estudios y cumplimiento ambiental para empresas y proyectos en Colombia.</p>
+        <p class="f-claim">Calentadores solares, soluciones sostenibles y consultoría ambiental en Colombia.</p>
         ${waButton(`WhatsApp ${SITE.waLabel}`, "Hola, quiero hablar con Grupo Sole sobre un tema ambiental.", { cls: "btn btn-line-inv", origen: "footer" })}
       </div>
-      ${col("Servicios", LINEAS.map((l) => [l.corto, l.path]).concat([["Todos los servicios", "/servicios/"]]))}
+      ${col("Productos", PRODUCTOS.map((p) => [p.nombre, p.href]))}
+      ${col("Consultoría", LINEAS.map((l) => [l.corto, l.path]).concat([["Todos los servicios", "/servicios/"]]))}
       ${col("Empresa", [
         ["Sectores", "/sectores/"],
         ["Hidrocarburos", "/sectores/hidrocarburos/"],
         ["Nosotros", "/nosotros/"],
         ["Contacto", "/contacto/"],
         ["Autodiagnóstico ambiental", "/diagnostico-ambiental/"],
-      ])}
-      ${col("Recursos", [
         ["¿ANLA o CAR?", "/recursos/anla-o-car/"],
         ["Checklist de obligaciones", "/recursos/checklist-obligaciones-ambientales/"],
         ["Glosario ambiental", "/recursos/glosario/"],
-        ["Energía solar", "/energia-solar/"],
-        ["Calentadores solares de agua", "/calentadores-de-agua-solares/"],
       ])}
     </div>
     <div class="f-bottom mono">
-      <span>© ${new Date().getFullYear()} Grupo Sole · Consultoría Ambiental · Colombia</span>
+      <span>© ${new Date().getFullYear()} Grupo Sole · Construcción Sostenible · Colombia</span>
       <a href="/politica-de-privacidad/">Política de privacidad y tratamiento de datos</a>
     </div>
   </div>

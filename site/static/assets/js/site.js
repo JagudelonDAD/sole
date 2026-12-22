@@ -20,16 +20,60 @@
   }
 
   /* Menú de servicios: Escape lo cierra y al elegir una opción se oculta enseguida */
-  var mega = document.querySelector(".has-mega");
-  if (mega) {
+  document.querySelectorAll(".has-mega").forEach(function (mega) {
     mega.addEventListener("keydown", function (e) {
       if (e.key === "Escape") { mega.classList.add("closed"); document.activeElement.blur(); }
     });
     mega.addEventListener("mouseleave", function () { mega.classList.remove("closed"); });
     mega.querySelectorAll(".mega a").forEach(function (a) {
-      a.addEventListener("click", function () { mega.classList.add("closed"); });
+      a.addEventListener("click", function () {
+        mega.classList.add("closed");
+        if (nav && nav.classList.contains("open")) toggle.click();
+      });
     });
+  });
+
+  /* Mi cotización: junta lo elegido y arma el mensaje de WhatsApp */
+  var bar = document.querySelector("[data-cot]");
+  if (bar) {
+    var sel = [];
+    var btns = document.querySelectorAll("[data-add]");
+    var pinta = function () {
+      btns.forEach(function (b) {
+        var on = sel.indexOf(b.getAttribute("data-add")) > -1;
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.textContent = on ? "En tu cotización" : "Agregar a mi cotización";
+      });
+      bar.hidden = !sel.length;
+      document.body.classList.toggle("con-cot", !!sel.length);
+      bar.querySelector("[data-cot-n]").textContent = sel.length === 1 ? "1 elemento" : sel.length + " elementos";
+      bar.querySelector("[data-cot-l]").textContent = sel.join(", ");
+      /* Con consultoría va al WhatsApp principal; solo productos, al de ventas */
+      var cons = [].some.call(btns, function (b) { return b.hasAttribute("data-cons") && sel.indexOf(b.getAttribute("data-add")) > -1; });
+      bar.querySelector("[data-cot-wa]").href = "https://wa.me/" + (cons ? WA : bar.getAttribute("data-ventas")) + "?text=" +
+        encodeURIComponent("Hola Grupo Sole, quiero cotizar:\n- " + sel.join("\n- "));
+    };
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var v = b.getAttribute("data-add"), i = sel.indexOf(v);
+        if (i > -1) sel.splice(i, 1); else sel.push(v);
+        pinta();
+      });
+    });
+    bar.querySelector("[data-cot-x]").addEventListener("click", function () { sel = []; pinta(); });
   }
+
+  /* Matriz de obligaciones: filtro del ejemplo */
+  var fil = document.querySelectorAll("[data-fil]");
+  fil.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.getAttribute("data-fil");
+      fil.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      document.querySelectorAll("[data-ob]").forEach(function (r) {
+        r.hidden = f !== "todas" && r.getAttribute("data-ob").split(" ").indexOf(f) < 0;
+      });
+    });
+  });
 
   /* Analytics: clics a WhatsApp como evento de contacto */
   document.addEventListener("click", function (e) {
