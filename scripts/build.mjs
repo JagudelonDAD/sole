@@ -13,6 +13,7 @@ import inicio from "../site/pages/inicio.mjs";
 import * as generales from "../site/pages/generales.mjs";
 import * as sect from "../site/pages/sectores.mjs";
 import * as solar from "../site/pages/solar.mjs";
+import { DUE_DILIGENCE } from "../site/pages/due-diligence.mjs";
 import { SITE } from "../site/lib/base.mjs";
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -22,7 +23,8 @@ const STATIC = join(RAIZ, "site/static");
 const PAGINAS = [
   inicio,
   generales.servicios,
-  ...SERVICIOS.map(paginaServicio),
+  ...SERVICIOS.map(paginaServicio).map((p) =>
+    p.path === "/servicios/asesoria-auditoria/due-diligence-ambiental/" ? { ...p, ...DUE_DILIGENCE } : p),
   sect.sectores,
   sect.hidrocarburos,
   generales.diagnostico,
