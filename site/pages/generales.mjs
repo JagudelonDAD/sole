@@ -5,7 +5,7 @@ import { LINEAS, servicio } from "../content/servicios.mjs";
 /* ───────────── /servicios/ ───────────── */
 export const servicios = {
   path: "/servicios/",
-  title: "Servicios de Consultoría Ambiental | Grupo Sole",
+  title: "Servicios de Consultoría Ambiental | Grupo SOLE",
   description: "Permisos ambientales, cumplimiento ambiental empresarial, estudios y licenciamiento, due diligence, interventoría y capacitación en Colombia.",
   crumbs: [["Inicio", "/"], ["Servicios", "/servicios/"]],
   body: `
@@ -52,12 +52,12 @@ const PREGUNTAS = [
 
 export const diagnostico = {
   path: "/diagnostico-ambiental/",
-  title: "Autodiagnóstico Ambiental Gratuito para Empresas | Grupo Sole",
+  title: "Autodiagnóstico Ambiental Gratuito para Empresas | Grupo SOLE",
   description: "Responde 8 preguntas y descubre si tu empresa podría tener obligaciones ambientales pendientes. Gratis, en 2 minutos y sin registrarte.",
   crumbs: [["Inicio", "/"], ["Autodiagnóstico ambiental", "/diagnostico-ambiental/"]],
   body: `
 <section class="page-hero topo-bg"><div class="wrap">
-  <p class="mono kicker"><span class="kicker-num">8</span> preguntas · 2 minutos</p>
+  <p class="mono kicker">8 preguntas · 2 minutos</p>
   <h1>Autodiagnóstico ambiental para empresas</h1>
   <p class="lead">Responde con sinceridad. El resultado se calcula en tu navegador: no guardamos tus respuestas. Si quieres, al final puedes enviárnoslo por WhatsApp.</p>
 </div></section>
@@ -78,7 +78,7 @@ export const diagnostico = {
     <div class="diag-res" data-diag-res hidden aria-live="polite"></div>
   </div>
   <aside class="aside-card">
-    <p class="mono" style="color:var(--signal-ink)">CÓMO SE LEE</p>
+    <p class="mono" style="color:var(--signal-ink)">Cómo se lee</p>
     <h2>Tres resultados posibles</h2>
     <p><strong>7–8 “Sí”:</strong> vas bien. Conviene una revisión anual.</p>
     <p><strong>4–6 “Sí”:</strong> hay brechas que conviene cerrar antes de una visita.</p>
@@ -91,14 +91,14 @@ export const diagnostico = {
 /* ───────────── /nosotros/ ───────────── */
 export const nosotros = {
   path: "/nosotros/",
-  title: "Nosotros: Ingeniería Ambiental con Trato Directo | Grupo Sole",
-  description: "Grupo Sole es una firma de consultoría e ingeniería ambiental en Colombia. Cada proyecto lo dirige un ingeniero ambiental que responde directamente al cliente.",
+  title: "Nosotros: Ingeniería Ambiental con Trato Directo | Grupo SOLE",
+  description: "Grupo SOLE es una firma de consultoría e ingeniería ambiental en Colombia. Cada proyecto lo dirige un ingeniero ambiental que responde directamente al cliente.",
   crumbs: [["Inicio", "/"], ["Nosotros", "/nosotros/"]],
   body: `
 <section class="page-hero topo-bg"><div class="wrap">
   <p class="mono kicker"><span class="kicker-num">GS</span> Nosotros</p>
   <h1>Ingeniería ambiental con trato directo</h1>
-  <p class="lead">Grupo Sole nació trabajando con energía solar y eficiencia. Hoy aplicamos esa misma mirada práctica a la consultoría ambiental: ayudamos a empresas y proyectos a cumplir sus obligaciones, obtener sus permisos y licenciar sus proyectos sin perder tiempo.</p>
+  <p class="lead">Grupo SOLE nació trabajando con energía solar y eficiencia. Hoy aplicamos esa misma mirada práctica a la consultoría ambiental: ayudamos a empresas y proyectos a cumplir sus obligaciones, obtener sus permisos y licenciar sus proyectos sin perder tiempo.</p>
 </div></section>
 <section class="sec"><div class="wrap layout-aside" style="padding-block:0">
   <div class="prose">
@@ -117,10 +117,10 @@ export const nosotros = {
     <p>Durante años instalamos calentadores solares y acompañamos a hogares y empresas en su transición energética. Esa experiencia nos enseñó que la sostenibilidad se construye con decisiones técnicas concretas y con el cumplimiento de reglas claras. Hoy ese es nuestro foco principal, y seguimos atendiendo la <a href="/energia-solar/">línea de energía solar</a>.</p>
   </div>
   <aside class="aside-card">
-    <p class="mono" style="color:var(--signal-ink)">HABLEMOS</p>
+    <p class="mono" style="color:var(--signal-ink)">Hablemos</p>
     <h2>¿Quieres conocer al equipo?</h2>
     <p>Agenda una llamada corta para contarnos tu caso. Sin costo y sin compromiso.</p>
-    ${waButton("Agendar por WhatsApp", "Hola, quiero agendar una llamada con Grupo Sole para contarles mi caso.", { cls: "btn btn-wa btn-block", origen: "nosotros" })}
+    ${waButton("Agendar por WhatsApp", "Hola, quiero agendar una llamada con Grupo SOLE para contarles mi caso.", { cls: "btn btn-wa btn-block", origen: "nosotros" })}
   </aside>
 </div></section>
 <section class="sec sec-paper2"><div class="wrap">
@@ -140,7 +140,7 @@ const OPC_SERV = LINEAS.flatMap((l) => [l.menu, ...l.hijos.map((p) => servicio(p
 
 export const contacto = {
   path: "/contacto/",
-  title: "Contacto | Grupo Sole Consultoría Ambiental",
+  title: "Contacto | Grupo SOLE Consultoría Ambiental",
   description: "Escríbenos por WhatsApp o déjanos tus datos: te respondemos con la ruta a seguir para tu trámite, requerimiento o proyecto ambiental.",
   crumbs: [["Inicio", "/"], ["Contacto", "/contacto/"]],
   body: `
@@ -164,7 +164,7 @@ export const contacto = {
   </form>
   <aside>
     <ul class="contact-ch">
-      <li><span class="mono">WhatsApp</span><a href="${wa("Hola, quiero hablar con Grupo Sole sobre un tema ambiental.")}" target="_blank" rel="noopener" data-wa="contacto">${SITE.waLabel}</a></li>
+      <li><span class="mono">WhatsApp</span><a href="${wa("Hola, quiero hablar con Grupo SOLE sobre un tema ambiental.")}" target="_blank" rel="noopener" data-wa="contacto">Escríbenos</a></li>
       <li><span class="mono">Cobertura</span><span style="font:500 1.3rem var(--serif)">Colombia</span></li>
     </ul>
     <p class="form-note" style="margin-top:18px">¿Aún no sabes qué necesitas? Prueba el <a href="/diagnostico-ambiental/">autodiagnóstico ambiental</a>.</p>
@@ -175,8 +175,8 @@ export const contacto = {
 /* ───────────── /politica-de-privacidad/ ───────────── */
 export const privacidad = {
   path: "/politica-de-privacidad/",
-  title: "Política de Privacidad y Tratamiento de Datos | Grupo Sole",
-  description: "Política de privacidad y tratamiento de datos personales de Grupo Sole, conforme a la Ley 1581 de 2012.",
+  title: "Política de Privacidad y Tratamiento de Datos | Grupo SOLE",
+  description: "Política de privacidad y tratamiento de datos personales de Grupo SOLE, conforme a la Ley 1581 de 2012.",
   crumbs: [["Inicio", "/"], ["Política de privacidad", "/politica-de-privacidad/"]],
   body: `
 <section class="page-hero"><div class="wrap">
@@ -184,7 +184,7 @@ export const privacidad = {
   <h1>Política de privacidad y tratamiento de datos personales</h1>
 </div></section>
 <div class="wrap" style="padding-block:40px 80px"><div class="prose">
-  <p>Grupo Sole respeta la privacidad de quienes visitan este sitio y trata los datos personales conforme a la Ley 1581 de 2012 y sus normas reglamentarias.</p>
+  <p>Grupo SOLE respeta la privacidad de quienes visitan este sitio y trata los datos personales conforme a la Ley 1581 de 2012 y sus normas reglamentarias.</p>
   <h2>Qué datos recibimos</h2>
   <p>Este sitio no tiene formularios que almacenen información. Cuando nos escribes por WhatsApp —directamente o desde el formulario de contacto, que solo arma el mensaje— recibimos los datos que decidas compartir: nombre, empresa, cargo, ubicación y la descripción de tu caso.</p>
   <h2>Para qué los usamos</h2>
@@ -197,7 +197,7 @@ export const privacidad = {
   <h2>Medición del sitio</h2>
   <p>Usamos Google Analytics para conocer de forma agregada cómo se usa el sitio (páginas visitadas, origen de las visitas). Puedes bloquear estas cookies desde la configuración de tu navegador.</p>
   <h2>Tus derechos</h2>
-  <p>Como titular puedes conocer, actualizar, rectificar y solicitar la supresión de tus datos, revocar la autorización y presentar quejas ante la Superintendencia de Industria y Comercio. Para ejercerlos, escríbenos por WhatsApp al ${SITE.waLabel} indicando tu solicitud.</p>
+  <p>Como titular puedes conocer, actualizar, rectificar y solicitar la supresión de tus datos, revocar la autorización y presentar quejas ante la Superintendencia de Industria y Comercio. Para ejercerlos, escríbenos por <a href="${wa("Hola Grupo SOLE, quiero hacer una solicitud sobre mis datos personales.")}" target="_blank" rel="noopener">WhatsApp</a> indicando tu solicitud.</p>
   <h2>Vigencia</h2>
   <p>Esta política rige desde su publicación y puede actualizarse; la versión vigente es siempre la publicada en esta página.</p>
 </div></div>`,
@@ -206,7 +206,7 @@ export const privacidad = {
 /* ───────────── /recursos/ ───────────── */
 export const recursos = {
   path: "/recursos/",
-  title: "Recursos de Gestión Ambiental: Guías y Checklist | Grupo Sole",
+  title: "Recursos de Gestión Ambiental: Guías y Checklist | Grupo SOLE",
   description: "Guías prácticas sobre trámites ambientales en Colombia: ¿ANLA o CAR?, checklist de obligaciones ambientales y glosario de siglas.",
   crumbs: [["Inicio", "/"], ["Recursos", "/recursos/"]],
   body: `
@@ -250,7 +250,7 @@ const articulo = ({ path, title, description, kicker, h1, lead, crumb, cuerpo, a
 
 export const anlaOCar = articulo({
   path: "/recursos/anla-o-car/",
-  title: "¿ANLA o CAR? Ante Quién Tramitar tu Licencia o Permiso | Grupo Sole",
+  title: "¿ANLA o CAR? Ante Quién Tramitar tu Licencia o Permiso | Grupo SOLE",
   description: "Guía práctica para saber si tu proyecto se tramita ante la ANLA, la corporación autónoma regional o la autoridad ambiental urbana.",
   kicker: "Guía",
   crumb: "¿ANLA o CAR?",
@@ -293,7 +293,7 @@ const CHECK = [
 
 export const checklist = articulo({
   path: "/recursos/checklist-obligaciones-ambientales/",
-  title: "Checklist: 10 Obligaciones Ambientales de toda Empresa | Grupo Sole",
+  title: "Checklist: 10 Obligaciones Ambientales de toda Empresa | Grupo SOLE",
   description: "Revisa en 5 minutos las 10 obligaciones ambientales más comunes de las empresas en Colombia: permisos, ICA, matriz legal, DGA, RESPEL, PUEAA y más.",
   kicker: "Checklist",
   crumb: "Checklist de obligaciones",
@@ -329,7 +329,7 @@ const GLOSARIO = [
 
 export const glosario = articulo({
   path: "/recursos/glosario/",
-  title: "Glosario Ambiental: Siglas ANLA, CAR, PMA, ICA, RUA | Grupo Sole",
+  title: "Glosario Ambiental: Siglas ANLA, CAR, PMA, ICA, RUA | Grupo SOLE",
   description: "Qué significan ANLA, CAR, EIA, DAA, PMA, ICA, DGA, RESPEL, RUA, PUEAA, PGRMV, VITAL y otras siglas de la gestión ambiental en Colombia.",
   kicker: "Glosario",
   crumb: "Glosario",
@@ -344,7 +344,7 @@ export const glosario = articulo({
 /* ───────────── 404 ───────────── */
 export const noEncontrada = {
   path: "/404.html",
-  title: "Página no encontrada | Grupo Sole",
+  title: "Página no encontrada | Grupo SOLE",
   description: "La página que buscas no existe o cambió de dirección.",
   noindex: true,
   body: `<section class="nf topo-bg"><div class="wrap">

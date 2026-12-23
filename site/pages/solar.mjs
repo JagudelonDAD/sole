@@ -11,7 +11,7 @@ const comprar = (msg = COMPRAR, cls = "btn btn-signal", origen = "solar") => waB
 const pdf = (href, txt) => `<a class="btn btn-line" href="${href}" target="_blank" rel="noopener">${icon.download}<span>${txt}</span></a>`;
 
 const banda = `<div class="solar-band"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center">
-  <p class="mono" style="text-transform:uppercase">Grupo Sole · Línea de energía solar</p>
+  <p class="mono" style="text-transform:uppercase">Grupo SOLE · Línea de energía solar</p>
   <p>¿Buscas permisos, licencias o cumplimiento ambiental? <a class="text-link" href="/">Conoce nuestra consultoría ambiental ${icon.arrow}</a></p>
 </div></div>`;
 
@@ -45,7 +45,7 @@ const ctaSolar = (origen) => `<section class="cta-final"><div class="wrap cta-in
 /* ───────────── /energia-solar/ ───────────── */
 export const energiaSolar = {
   path: "/energia-solar/",
-  title: "Energía Solar para Hogares y Empresas | Grupo Sole",
+  title: "Energía Solar para Hogares y Empresas | Grupo SOLE",
   description: "Calentadores solares de agua y soluciones de energía solar para hogares y empresas en Colombia. Ahorra en costos y cuida el medio ambiente.",
   crumbs: [["Inicio", "/"], ["Energía solar", "/energia-solar/"]],
   body: `${banda}
@@ -54,7 +54,7 @@ export const energiaSolar = {
     <p class="mono kicker"><span class="kicker-num">☀</span> Energía solar</p>
     <h1>Energía solar para un futuro sostenible</h1>
     <p class="lead">Transformamos la energía del sol en soluciones accesibles para tu hogar o empresa.</p>
-    <p>En GRUPO SOLE creemos que el futuro de la energía es renovable y accesible. Ofrecemos soluciones tecnológicas que aprovechan la energía del sol para impulsar hogares y empresas hacia la autosostenibilidad, reducir la huella de carbono y ahorrar en costos energéticos.</p>
+    <p>En Grupo SOLE creemos que el futuro de la energía es renovable y accesible. Ofrecemos soluciones tecnológicas que aprovechan la energía del sol para impulsar hogares y empresas hacia la autosostenibilidad, reducir la huella de carbono y ahorrar en costos energéticos.</p>
     <div class="acts"><a class="btn btn-ink" href="/calentadores-de-agua-solares/"><span>Ver calentadores solares</span>${icon.arrow}</a>${comprar("Hola, quiero información sobre soluciones de energía solar.", "btn btn-line", "energia-solar")}</div>
   </div>
   ${img(`${U}/08/Beneficios-de-los-calentadores-solares-frente-a-los-electricos.webp`, "Beneficios de los calentadores solares frente a los eléctricos", { eager: true })}
@@ -121,14 +121,14 @@ export const calentadores = {
   <div>
     <p class="mono kicker"><span class="kicker-num">☀</span> Soluciones eficientes y ecológicas</p>
     <h1>Calentadores Solares de Agua</h1>
-    <p class="lead">En GRUPO SOLE transformamos la energía solar en confort y ahorro. Con más de 10 años de experiencia y más de 1000 proyectos exitosos, ofrecemos calentadores solares de agua de la más alta calidad, diseñados para brindarte eficiencia energética y sostenibilidad.</p>
+    <p class="lead">En Grupo SOLE transformamos la energía solar en confort y ahorro. Con más de 10 años de experiencia y más de 1000 proyectos exitosos, ofrecemos calentadores solares de agua de la más alta calidad, diseñados para brindarte eficiencia energética y sostenibilidad.</p>
     <div class="acts">${comprar(COMPRAR, "btn btn-signal btn-lg", "calentadores-hero")}<a class="btn btn-line btn-lg" href="#productos"><span>Ver productos</span>${icon.arrow}</a></div>
   </div>
   ${img(`${U}/10/calentadores-de-agua-en-bogota-grupo-sole.webp`, "calentadores de agua en bogota- grupo sole", { eager: true })}
 </section>
 <section class="sec sec-paper2" id="productos"><div class="wrap">
   ${label("01", "Nuestros productos")}
-  <div class="sec-head"><h2 class="h-sec">Calentadores solares de agua</h2><p>En GRUPO SOLE ofrecemos una variedad de calentadores solares de agua diseñados para diferentes necesidades.</p></div>
+  <div class="sec-head"><h2 class="h-sec">Calentadores solares de agua</h2><p>En Grupo SOLE ofrecemos una variedad de calentadores solares de agua diseñados para diferentes necesidades.</p></div>
   <div class="prod-grid">
     ${prodCard("/calentador-de-agua-solar-presurizado/", "Calentador de agua solar presurizado", `${U}/10/calentador-de-agua-solar-presurizado-grupo-sole.webp`, "calentador de agua solar presurizado - grupo sole", GAL_PRES, PDF_PRES, "Ficha técnica presurizado", "Hola, quiero comprar el calentador de agua solar presurizado.")}
     ${prodCard("/calentador-de-agua-solar-sin-presion/", "Calentador de agua solar despresurizado", `${U}/10/venta-de-calentador-de-agua-solar-despresurizado-grupo-sole.webp`, "venta de calentador de agua solar despresurizado - grupo sole", GAL_DESP, PDF_DESP, "Ficha técnica despresurizado", "Hola, quiero comprar el calentador de agua solar despresurizado.")}
@@ -141,7 +141,7 @@ export const calentadores = {
       <h2 class="h-sec">¿Por qué elegir calentadores solares de agua?</h2>
       <p>Los calentadores solares de agua son la opción perfecta para reducir costos y contribuir al cuidado del medio ambiente. Estos sistemas aprovechan la energía del sol para calentar el agua de tu hogar o negocio, disminuyendo significativamente tu consumo de energía eléctrica o de gas.</p>
       ${lista([
-        "Ahorro económico: reduce hasta un 80 % en tu factura de energía.",
+        "Ahorro económico: reduce hasta un 80 % en tu factura de energía.",
         "Eficiencia energética: aprovecha al máximo la energía solar disponible.",
         "Sostenibilidad: contribuye a la reducción de emisiones de CO2.",
       ])}
@@ -153,7 +153,7 @@ export const calentadores = {
 <section class="sec sec-paper2"><div class="wrap">
   <div class="split-2">
     <div>${label("03", "Beneficios")}<h2 class="h-sec">Beneficios de nuestros calentadores solares</h2>
-      <p>Al elegir un calentador solar de agua de GRUPO SOLE, obtienes:</p>
+      <p>Al elegir un calentador solar de agua de Grupo SOLE, obtienes:</p>
       ${lista([
         "Durabilidad: materiales de alta calidad que garantizan una larga vida útil.",
         "Fácil mantenimiento: diseños que requieren un mantenimiento mínimo.",
@@ -165,7 +165,7 @@ export const calentadores = {
 </div></section>
 <section class="sec"><div class="wrap">
   ${label("05", "Instalación")}
-  <div class="sec-head"><h2 class="h-sec">Instalación profesional y soporte técnico</h2><p>En GRUPO SOLE no solo vendemos calentadores solares de agua; también ofrecemos instalación profesional y soporte técnico especializado para asegurarnos de que tu sistema funcione a la perfección desde el primer día.</p></div>
+  <div class="sec-head"><h2 class="h-sec">Instalación profesional y soporte técnico</h2><p>En Grupo SOLE no solo vendemos calentadores solares de agua; también ofrecemos instalación profesional y soporte técnico especializado para asegurarnos de que tu sistema funcione a la perfección desde el primer día.</p></div>
   <div class="grid-3">
     <div class="box"><h3>Sistemas de alta capacidad</h3><p>Perfectos para empresas y grandes instalaciones.</p></div>
     <div class="box"><h3>Sistemas compactos</h3><p>Ideales para hogares con espacio limitado.</p></div>
@@ -175,7 +175,7 @@ export const calentadores = {
     ${img(`${U}/08/Sistema-solar-de-agua-caliente-en-uso.webp`, "Sistema solar de agua caliente en uso")}
     ${img(`${U}/08/Tecnico-instalando-calentador-solar-de-agua.webp`, "Tecnico instalando calentador solar de agua")}
     ${img(`${U}/08/Panel-solar-termico-para-calentador-de-agua.webp`, "Panel solar térmico para calentador de agua")}
-    ${img(`${U}/08/Beneficios-de-los-calentadores-solares-de-agua-de-GRUPO-SOLE.webp`, "Beneficios de los calentadores solares de agua de GRUPO SOLE")}
+    ${img(`${U}/08/Beneficios-de-los-calentadores-solares-de-agua-de-GRUPO-SOLE.webp`, "Beneficios de los calentadores solares de agua de Grupo SOLE")}
     ${img(`${U}/08/Ejemplo-de-ahorro-energetico-con-calentadores-solares.webp`, "Ejemplo de ahorro energetico con calentadores solares")}
     ${img(`${U}/08/Panel-solar-para-calentador-de-agua.webp`, "Panel solar para calentador de agua")}
     ${img(`${U}/08/Instalacion-de-calentadores-solares-de-agua-en-empresa-1.webp`, "Instalacion de calentadores solares de agua en empresa")}
@@ -199,7 +199,7 @@ function producto({ path, title, description, nombre, mainImg, mainAlt, gal, spe
         name: nombre,
         description,
         image: `${SITE.url}${mainImg}`,
-        brand: { "@type": "Brand", name: "Grupo Sole" },
+        brand: { "@type": "Brand", name: "Grupo SOLE" },
         category: "Calentadores solares de agua",
       },
     ],
@@ -230,7 +230,7 @@ function producto({ path, title, description, nombre, mainImg, mainAlt, gal, spe
 <section class="sec sec-rel"><div class="wrap">${label("→", "También te puede interesar")}<div class="grid-3">
   <a class="card-doc" href="${otro[0]}"><span class="card-tab mono">Producto</span><span class="card-t">${esc(otro[1])}</span><span class="card-d">Compara las dos opciones de calentador solar.</span><span class="card-go">${icon.arrow}</span></a>
   <a class="card-doc" href="/calentadores-de-agua-solares/"><span class="card-tab mono">Catálogo</span><span class="card-t">Calentadores solares de agua</span><span class="card-d">Beneficios, funcionamiento e instalación profesional.</span><span class="card-go">${icon.arrow}</span></a>
-  <a class="card-doc" href="/"><span class="card-tab mono">Grupo Sole</span><span class="card-t">Consultoría ambiental</span><span class="card-d">Permisos, licencias y cumplimiento ambiental para empresas y proyectos.</span><span class="card-go">${icon.arrow}</span></a>
+  <a class="card-doc" href="/"><span class="card-tab mono">Grupo SOLE</span><span class="card-t">Consultoría ambiental</span><span class="card-d">Permisos, licencias y cumplimiento ambiental para empresas y proyectos.</span><span class="card-go">${icon.arrow}</span></a>
 </div></div></section>
 ${ctaSolar(path)}`,
   };
@@ -238,7 +238,7 @@ ${ctaSolar(path)}`,
 
 export const presurizado = producto({
   path: "/calentador-de-agua-solar-presurizado/",
-  title: "Calentador de agua solar presurizado - Grupo Sole",
+  title: "Calentador de agua solar presurizado - Grupo SOLE",
   description:
     "Calentador solar presurizado con flujo protegido, anticongelante y tubos de calor de metal-cobre. Descarga la ficha técnica y compra por WhatsApp.",
   nombre: "Calentador de agua solar presurizado",
@@ -266,14 +266,14 @@ export const presurizado = producto({
     { q: "¿Requiere mantenimiento?", a: "Sí, es recomendable realizar un mantenimiento anual para verificar el estado de los tubos y el sistema en general, asegurando un rendimiento óptimo." },
     { q: "¿Cuánto tiempo tarda en calentar el agua?", a: "El tiempo de calentamiento varía según la intensidad solar y la temperatura inicial del agua, pero generalmente puede calentar el agua en pocas horas durante días soleados." },
     { q: "¿Cuál es la vida útil del calentador?", a: "Con un mantenimiento adecuado, un calentador de agua solar presurizado puede tener una vida útil de 15 a 25 años." },
-    { q: "¿Cuánto ahorro puedo esperar en mis facturas de energía?", a: "El ahorro varía según el consumo de agua caliente y la ubicación, pero muchos usuarios reportan una reducción significativa en sus facturas de energía, a menudo del 50 % o más." },
+    { q: "¿Cuánto ahorro puedo esperar en mis facturas de energía?", a: "El ahorro varía según el consumo de agua caliente y la ubicación, pero muchos usuarios reportan una reducción significativa en sus facturas de energía, a menudo del 50 % o más." },
   ],
   otro: ["/calentador-de-agua-solar-sin-presion/", "Calentador de agua solar despresurizado"],
 });
 
 export const despresurizado = producto({
   path: "/calentador-de-agua-solar-sin-presion/",
-  title: "Calentador de agua solar despresurizadas - Grupo Sole",
+  title: "Calentador de agua solar despresurizadas - Grupo SOLE",
   description:
     "Calentador solar despresurizado con termosifón: el agua se calienta de forma natural. Para hogares, riego, cabañas y piscinas. Ficha técnica y compra.",
   nombre: "Calentador de agua solar despresurizado",

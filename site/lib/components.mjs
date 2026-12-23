@@ -46,10 +46,10 @@ export function relacionados(paths) {
     } else {
       const extra = {
         "/diagnostico-ambiental/": ["Autodiagnóstico ambiental", "8 preguntas para saber si tu empresa tiene obligaciones pendientes.", "Herramienta"],
-        "/sectores/hidrocarburos/": ["Hidrocarburos", "Due diligence, ICA, PMA e inversión del 1 % para operadoras.", "Sector"],
+        "/sectores/hidrocarburos/": ["Hidrocarburos", "Due diligence, ICA, PMA e inversión del 1 % para operadoras.", "Sector"],
         "/sectores/": ["Sectores", "Obligaciones típicas y servicios recomendados por sector.", "Sectores"],
         "/recursos/anla-o-car/": ["¿ANLA o CAR?", "Cómo saber ante qué autoridad tramitar tu proyecto.", "Guía"],
-        "/energia-solar/": ["Energía solar", "Calentadores solares y eficiencia energética.", "Grupo Sole"],
+        "/energia-solar/": ["Energía solar", "Calentadores solares y eficiencia energética.", "Grupo SOLE"],
       }[p];
       [titulo, texto, tag] = extra;
     }

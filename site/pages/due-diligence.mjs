@@ -11,7 +11,7 @@ export const DUE_DILIGENCE = {
   },
   {
     "q": "¿Cuándo conviene hacerlo?",
-    "a": "Antes de comprar, ceder o recibir una licencia ambiental, antes de una visita de seguimiento, cuando llega un requerimiento o cuando quieres cerrar obligaciones y terminar un proyecto."
+    "a": "Antes de ceder o recibir una licencia ambiental, antes de una visita de seguimiento, cuando llega un requerimiento o cuando quieres cerrar obligaciones y terminar un proyecto."
   },
   {
     "q": "¿Cuánto tarda?",

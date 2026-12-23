@@ -33,7 +33,7 @@ const SECTORES = [
   },
   {
     id: "energia", nombre: "Energía, incluida la solar", obl: OBL["Energía"],
-    reto: "Grupo Sole viene del sector solar. Acompañamos los trámites ambientales de proyectos de energía —aprovechamiento forestal u ocupación de cauce durante la construcción, y la licencia o el instrumento que aplique según la capacidad del proyecto—, que se confirman caso a caso con la autoridad.",
+    reto: "Grupo SOLE viene del sector solar. Acompañamos los trámites ambientales de proyectos de energía —aprovechamiento forestal u ocupación de cauce durante la construcción, y la licencia o el instrumento que aplique según la capacidad del proyecto—, que se confirman caso a caso con la autoridad.",
     serv: ["/servicios/licenciamiento-ambiental/", "/servicios/permisos-ambientales/aprovechamiento-forestal/", "/servicios/permisos-ambientales/ocupacion-de-cauce/", "/servicios/licenciamiento-ambiental/plan-de-manejo-ambiental/"],
   },
   {
@@ -60,7 +60,7 @@ const SECTORES = [
 
 export const sectores = {
   path: "/sectores/",
-  title: "Consultoría Ambiental por Sector | Grupo Sole",
+  title: "Consultoría Ambiental por Sector | Grupo SOLE",
   description: "Obligaciones ambientales típicas y servicios recomendados para industria, construcción, infraestructura, minería, hidrocarburos, energía y más.",
   crumbs: [["Inicio", "/"], ["Sectores", "/sectores/"]],
   body: `
@@ -89,7 +89,7 @@ ${ctaFinal("¿Tu sector no aparece o tu caso es particular?", "Cuéntanos qué h
 };
 
 const HALLAZGOS = [
-  ["Inversión forzosa del 1 %", "Plan de inversión radicado sin aprobación; obligación acumulada de varios periodos.", "alto"],
+  ["Inversión forzosa del 1 %", "Plan de inversión radicado sin aprobación; obligación acumulada de varios periodos.", "alto"],
   ["Ficha de manejo de aguas residuales", "Monitoreos sin laboratorio acreditado en dos periodos del ICA.", "alto"],
   ["Concesión de aguas", "Caudal captado registrado por encima del otorgado en temporada seca.", "medio"],
   ["Plan de contingencia", "Simulacro anual sin evidencias en el último ICA.", "medio"],
@@ -97,15 +97,15 @@ const HALLAZGOS = [
 ];
 
 const FAQ_HC = [
-    { q: "¿En qué momento conviene un due diligence ambiental?", a: "Antes de comprar, ceder, hacer farm-in o farm-out, o financiar un activo; y también de forma preventiva, antes de una visita de seguimiento de la ANLA." },
+    { q: "¿En qué momento conviene un due diligence ambiental?", a: "Antes de ceder o recibir una licencia, hacer farm-in o farm-out, o financiar un activo; y también de forma preventiva, antes de una visita de seguimiento de la ANLA." },
     { q: "¿Trabajan solo con la ANLA?", a: "Los proyectos de hidrocarburos licenciados son competencia de la ANLA, pero muchos permisos asociados y las obligaciones locales pasan por las corporaciones autónomas regionales. Revisamos ambos frentes." },
     { q: "¿La información del expediente se maneja con confidencialidad?", a: "Sí. Trabajamos bajo acuerdo de confidencialidad y usamos la información solo para el propósito de la revisión." },
   ];
 
 export const hidrocarburos = {
   path: "/sectores/hidrocarburos/",
-  title: "Consultoría Ambiental para Hidrocarburos | Grupo Sole",
-  description: "Due diligence ambiental, auditoría de cumplimiento de licencias, ICA, PMA e inversión del 1 % para operadoras de exploración y producción de hidrocarburos.",
+  title: "Consultoría Ambiental para Hidrocarburos | Grupo SOLE",
+  description: "Due diligence ambiental, auditoría de cumplimiento de licencias, ICA, PMA e inversión del 1 % para operadoras de exploración y producción de hidrocarburos.",
   crumbs: [["Inicio", "/"], ["Sectores", "/sectores/"], ["Hidrocarburos", "/sectores/hidrocarburos/"]],
   faqs: FAQ_HC,
   schema: [],
@@ -126,7 +126,7 @@ export const hidrocarburos = {
       <p class="ficha-head mono"><span>Ficha del sector</span><span class="ficha-dot" aria-hidden="true"></span></p>
       <dl>
         <div><dt class="mono">Autoridad</dt><dd>ANLA (licencia y seguimiento) · CAR para permisos y obligaciones locales</dd></div>
-        <div><dt class="mono">Instrumentos</dt><dd>Licencia ambiental · PMA · ICA · inversión del 1 % · compensaciones · plan de abandono</dd></div>
+        <div><dt class="mono">Instrumentos</dt><dd>Licencia ambiental · PMA · ICA · inversión del 1 % · compensaciones · plan de abandono</dd></div>
         <div><dt class="mono">Ciclo</dt><dd>Exploración · perforación · producción · transporte · abandono</dd></div>
         <div><dt class="mono">Para</dt><dd>Operadoras, socios no operadores, inversionistas y financiadores</dd></div>
       </dl>
@@ -142,7 +142,7 @@ export const hidrocarburos = {
       <p>Licencias modificadas varias veces, cambios de titular, ICA de muchos periodos, conceptos técnicos y requerimientos que se cruzan. Ahí se esconden las contingencias.</p>
     </div>
     <div class="grid-3">
-      <div class="box"><h3>Antes de una transacción</h3><p>Compra, cesión, farm-in o farm-out: saber qué obligaciones hereda el nuevo titular y cuánto cuesta cerrarlas.</p></div>
+      <div class="box"><h3>Antes de una cesión</h3><p>Cesión, farm-in o farm-out: saber qué obligaciones hereda el nuevo titular y cuánto cuesta cerrarlas.</p></div>
       <div class="box"><h3>Antes de una visita de seguimiento</h3><p>Llegar con las evidencias ordenadas y las brechas identificadas, no descubrirlas en el acta.</p></div>
       <div class="box"><h3>Cuando ya llegó el requerimiento</h3><p>Soporte técnico para responder a tiempo y con pruebas, en coordinación con el equipo jurídico.</p></div>
     </div>
@@ -155,7 +155,7 @@ export const hidrocarburos = {
       ${label("02", "Enfoque")}
       <h2 class="h-sec">Análisis preventivo, con los criterios de evaluación de la autoridad</h2>
       <p>Conocemos cómo evalúa y hace seguimiento la autoridad ambiental. Por eso nuestro análisis no se queda en una lista de chequeo: interpreta cada obligación como la leería un evaluador, prioriza por riesgo y propone cómo cerrarla.</p>
-      <p>El resultado es un insumo para decidir: negociar el precio, exigir garantías, planear el cierre de brechas o preparar la siguiente visita.</p>
+      <p>El resultado es un insumo para decidir: acordar condiciones, exigir garantías, planear el cierre de brechas o preparar la siguiente visita.</p>
     </div>
     <div class="hc-list">
       <p class="mono hc-k">Qué revisamos</p>
@@ -164,7 +164,7 @@ export const hidrocarburos = {
         <li><span class="mono">b</span>Plan de Manejo Ambiental y fichas de seguimiento</li>
         <li><span class="mono">c</span>Informes de Cumplimiento Ambiental radicados</li>
         <li><span class="mono">d</span>Conceptos técnicos y requerimientos de seguimiento</li>
-        <li><span class="mono">e</span>Inversión forzosa del 1 % y compensaciones</li>
+        <li><span class="mono">e</span>Inversión forzosa del 1 % y compensaciones</li>
         <li><span class="mono">f</span>Permisos de uso de recursos asociados</li>
         <li><span class="mono">g</span>Procesos sancionatorios y medidas preventivas</li>
         <li><span class="mono">h</span>Planes de abandono y restauración</li>

@@ -61,41 +61,14 @@ const REDIRECCIONES = [
   ["/wp-sitemap.xml", "/sitemap.xml"],
 ];
 
-/* ── Fondo cartográfico (curvas de nivel) ───────────────────────────── */
-function topo(color, opacidad) {
-  let s = 7;
-  const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
-  const cerros = [
-    { cx: 640, cy: 360, n: 14, r0: 26, paso: 24 },
-    { cx: 260, cy: 640, n: 8, r0: 18, paso: 22 },
-  ];
-  const paths = [];
-  for (const c of cerros) {
-    const fases = Array.from({ length: 4 }, () => rnd() * Math.PI * 2);
-    const amp = [0.16, 0.1, 0.06, 0.035];
-    for (let k = 0; k < c.n; k++) {
-      const R = c.r0 + k * c.paso;
-      const pts = [];
-      const N = 72;
-      for (let i = 0; i < N; i++) {
-        const t = (i / N) * Math.PI * 2;
-        let f = 1;
-        amp.forEach((a, j) => (f += a * Math.sin((j + 2) * t + fases[j] + k * 0.13 * (j + 1))));
-        pts.push([c.cx + Math.cos(t) * R * f * 1.25, c.cy + Math.sin(t) * R * f]);
-      }
-      // Catmull-Rom cerrado → Bézier
-      let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
-      for (let i = 0; i < N; i++) {
-        const p0 = pts[(i - 1 + N) % N], p1 = pts[i], p2 = pts[(i + 1) % N], p3 = pts[(i + 2) % N];
-        const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
-        const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
-        d += `C${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${c2[0].toFixed(1)} ${c2[1].toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
-      }
-      const indice = k % 5 === 4;
-      paths.push(`<path d="${d}Z" stroke-width="${indice ? 1.7 : 0.9}"/>`);
-    }
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1000" fill="none" stroke="${color}" stroke-opacity="${opacidad}">${paths.join("")}</svg>`;
+/* ── Sol con halos, igual que en las ilustraciones ──────────────────── */
+function halos() {
+  let puntos = "";
+  for (let y = 380, f = 0; y < 520; y += 13, f++)
+    for (let x = 280 + (f % 2) * 7.5; x < 520; x += 15)
+      if (Math.hypot(x - 400, y - 400) < 112) puntos += `<circle cx="${x}" cy="${y}" r="${(1 + ((y - 380) / 140) * 4.6).toFixed(1)}"/>`;
+  const aro = (r, o) => `<circle cx="400" cy="400" r="${r}" fill="#6FB8A0" fill-opacity="${o}"/>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">${aro(396, 0.1)}${aro(308, 0.14)}${aro(218, 0.22)}<circle cx="400" cy="400" r="124" fill="#1D2038"/><circle cx="400" cy="400" r="119" fill="#F7C04A"/><g fill="#F09A3A">${puntos}</g></svg>`;
 }
 
 /* ── Utilidades ─────────────────────────────────────────────────────── */
@@ -111,8 +84,7 @@ function listar(dir) {
 rmSync(DIST, { recursive: true, force: true });
 mkdirSync(DIST, { recursive: true });
 cpSync(STATIC, DIST, { recursive: true });
-writeFileSync(join(DIST, "assets/img/topo.svg"), topo("#12201a", 0.11));
-writeFileSync(join(DIST, "assets/img/topo-inv.svg"), topo("#f3efe6", 0.07));
+writeFileSync(join(DIST, "assets/img/halos.svg"), halos());
 
 const version = createHash("sha1")
   .update(readFileSync(join(STATIC, "assets/css/site.css")))

@@ -1,12 +1,12 @@
 // Contenido de las líneas de servicio y de cada servicio.
-// Fuente: "Grupo Sole — Nuevo sitio de Consultoría Ambiental" (documento de contenido, oct. 2026).
+// Fuente: "Grupo SOLE — Nuevo sitio de Consultoría Ambiental" (documento de contenido, oct. 2026).
 // Normativa: verificar vigencia con el director técnico antes de cada actualización.
 
 const ANLA = ["ANLA", "https://www.anla.gov.co/"];
 const VITAL = "https://vital.anla.gov.co/";
 
 export const NORMAS = {
-  ley99: ["Ley 99 de 1993", "Sistema Nacional Ambiental, licencias ambientales e inversión del 1 % (art. 43)."],
+  ley99: ["Ley 99 de 1993", "Sistema Nacional Ambiental, licencias ambientales e inversión del 1 % (art. 43)."],
   d1076: ["Decreto 1076 de 2015", "Decreto Único Reglamentario del sector ambiente: licencias, permisos, vertimientos, residuos peligrosos, DGA."],
   l1333: ["Ley 1333 de 2009, modificada por la Ley 2387 de 2024", "Procedimiento sancionatorio ambiental.", "https://www.anla.gov.co/wanla/eureka/normativa/leyes/ley-2387-de-2024-procedimiento-sancionatorio-ambiental"],
   d766: ["Decreto 766 de 2026", "Modifica el régimen de residuos peligrosos del Decreto 1076 de 2015."],
@@ -18,7 +18,7 @@ export const NORMAS = {
   r909: ["Resolución 909 de 2008", "Normas y estándares de emisión para fuentes fijas."],
   r2254: ["Resolución 2254 de 2017", "Norma de calidad del aire ambiente."],
   r627: ["Resolución 627 de 2006", "Emisión de ruido y ruido ambiental."],
-  d2099: ["Decreto 2099 de 2016", "Inversión forzosa de no menos del 1 %."],
+  d2099: ["Decreto 2099 de 2016", "Inversión forzosa de no menos del 1 %."],
   rua: ["Registro Único Ambiental (IDEAM)", "Inscripción y reporte anual de generadores.", "https://ideam.gov.co/nuestra-entidad/estudios-ambientales/registros-ambientales/rua/que-es"],
   iso: ["NTC-ISO 14001:2015", "Sistemas de gestión ambiental: identificación y cumplimiento de requisitos legales."],
 };
@@ -33,7 +33,7 @@ export const SERVICIOS = [
     esLinea: true,
     menu: "Permisos y trámites ambientales",
     corto: "Permisos y trámites",
-    title: "Permisos Ambientales en Colombia | Grupo Sole",
+    title: "Permisos Ambientales en Colombia | Grupo SOLE",
     description:
       "Tramitamos concesión de aguas, vertimientos, emisiones, aprovechamiento forestal y ocupación de cauce ante la CAR y la ANLA, hasta obtener la resolución.",
     h1: "Permisos ambientales para empresas y proyectos en Colombia",
@@ -96,7 +96,7 @@ export const SERVICIOS = [
     path: "/servicios/permisos-ambientales/concesion-de-aguas/",
     linea: "01",
     menu: "Concesión de aguas",
-    title: "Concesión de Aguas Superficiales y Subterráneas | Grupo Sole",
+    title: "Concesión de Aguas Superficiales y Subterráneas | Grupo SOLE",
     description: "Tramitamos la concesión de aguas superficiales o subterráneas ante la CAR: demanda de agua, estudios de soporte, radicación y seguimiento.",
     h1: "Concesión de aguas superficiales y subterráneas",
     intro: [
@@ -147,7 +147,7 @@ export const SERVICIOS = [
     path: "/servicios/permisos-ambientales/permiso-de-vertimientos/",
     linea: "01",
     menu: "Permiso de vertimientos",
-    title: "Permiso de Vertimientos | Grupo Sole",
+    title: "Permiso de Vertimientos | Grupo SOLE",
     description: "Permiso de vertimientos ante la CAR o la ANLA: caracterización con laboratorio acreditado, evaluación ambiental del vertimiento y PGRMV.",
     h1: "Permiso de vertimientos",
     intro: [
@@ -198,7 +198,7 @@ export const SERVICIOS = [
     path: "/servicios/permisos-ambientales/permiso-de-emisiones-atmosfericas/",
     linea: "01",
     menu: "Permiso de emisiones atmosféricas",
-    title: "Permiso de Emisiones Atmosféricas | Grupo Sole",
+    title: "Permiso de Emisiones Atmosféricas | Grupo SOLE",
     description: "Permiso de emisiones atmosféricas para calderas, hornos y procesos industriales: inventario de fuentes, estudios de emisiones y radicación.",
     h1: "Permiso de emisiones atmosféricas",
     intro: [
@@ -249,7 +249,7 @@ export const SERVICIOS = [
     path: "/servicios/permisos-ambientales/aprovechamiento-forestal/",
     linea: "01",
     menu: "Aprovechamiento forestal",
-    title: "Permiso de Aprovechamiento Forestal | Grupo Sole",
+    title: "Permiso de Aprovechamiento Forestal | Grupo SOLE",
     description: "Permisos de aprovechamiento forestal y tratamientos silviculturales para obras y proyectos: inventario forestal, solicitud y compensaciones.",
     h1: "Permiso de aprovechamiento forestal y tratamientos silviculturales",
     intro: [
@@ -300,7 +300,7 @@ export const SERVICIOS = [
     path: "/servicios/permisos-ambientales/ocupacion-de-cauce/",
     linea: "01",
     menu: "Ocupación de cauce",
-    title: "Permiso de Ocupación de Cauce | Grupo Sole",
+    title: "Permiso de Ocupación de Cauce | Grupo SOLE",
     description: "Permiso de ocupación de cauce para puentes, box culverts, muros y captaciones: estudios hidráulicos, solicitud y seguimiento ante la CAR.",
     h1: "Permiso de ocupación de cauce",
     intro: [
@@ -352,7 +352,7 @@ export const SERVICIOS = [
     esLinea: true,
     menu: "Cumplimiento ambiental empresarial",
     corto: "Cumplimiento ambiental",
-    title: "Cumplimiento Ambiental para Empresas | Grupo Sole",
+    title: "Cumplimiento Ambiental para Empresas | Grupo SOLE",
     description: "Matriz legal, DGA, residuos peligrosos, PUEAA e ICA. Evita multas de hasta 100.000 SMMLV. Haz tu autodiagnóstico ambiental gratis.",
     h1: "Cumplimiento ambiental para empresas en Colombia",
     intro: [
@@ -417,7 +417,7 @@ export const SERVICIOS = [
     path: "/servicios/cumplimiento-ambiental/matriz-legal-ambiental/",
     linea: "02",
     menu: "Matriz legal ambiental",
-    title: "Matriz Legal Ambiental para Empresas | Grupo Sole",
+    title: "Matriz Legal Ambiental para Empresas | Grupo SOLE",
     description: "Elaboramos y actualizamos la matriz legal ambiental de tu empresa: normas aplicables, requisitos, evidencias de cumplimiento y plan de acción.",
     h1: "Matriz legal ambiental para empresas",
     intro: [
@@ -465,7 +465,7 @@ export const SERVICIOS = [
     path: "/servicios/cumplimiento-ambiental/departamento-de-gestion-ambiental/",
     linea: "02",
     menu: "Departamento de Gestión Ambiental (DGA)",
-    title: "Departamento de Gestión Ambiental (DGA) | Grupo Sole",
+    title: "Departamento de Gestión Ambiental (DGA) | Grupo SOLE",
     description: "Conformamos y registramos el Departamento de Gestión Ambiental (DGA) de tu empresa ante la autoridad ambiental, aunque tu equipo sea pequeño.",
     h1: "Conformación y registro del Departamento de Gestión Ambiental (DGA)",
     intro: [
@@ -512,7 +512,7 @@ export const SERVICIOS = [
     path: "/servicios/cumplimiento-ambiental/residuos-peligrosos-respel/",
     linea: "02",
     menu: "Residuos peligrosos (RESPEL) y RUA",
-    title: "Residuos Peligrosos RESPEL y RUA | Grupo Sole",
+    title: "Residuos Peligrosos RESPEL y RUA | Grupo SOLE",
     description: "Plan de gestión, registro y reporte en el RUA del IDEAM para generadores de residuos peligrosos, con los cambios del Decreto 766 de 2026.",
     h1: "Gestión de residuos peligrosos (RESPEL) y Registro Único Ambiental (RUA)",
     intro: [
@@ -567,7 +567,7 @@ export const SERVICIOS = [
     path: "/servicios/cumplimiento-ambiental/pueaa/",
     linea: "02",
     menu: "Uso eficiente del agua (PUEAA)",
-    title: "Programa de Uso Eficiente y Ahorro del Agua PUEAA | Grupo Sole",
+    title: "Programa de Uso Eficiente y Ahorro del Agua PUEAA | Grupo SOLE",
     description: "Diseñamos el Programa de Uso Eficiente y Ahorro del Agua (PUEAA) con metas realistas de reducción de pérdidas, ahorro y reúso.",
     h1: "Programa de Uso Eficiente y Ahorro del Agua (PUEAA)",
     intro: [
@@ -614,7 +614,7 @@ export const SERVICIOS = [
     path: "/servicios/cumplimiento-ambiental/informes-ica/",
     linea: "02",
     menu: "Informes de Cumplimiento Ambiental (ICA)",
-    title: "Informes de Cumplimiento Ambiental ICA | Grupo Sole",
+    title: "Informes de Cumplimiento Ambiental ICA | Grupo SOLE",
     description: "Elaboramos y radicamos ICA ante la ANLA (VITAL) y las CAR, con formatos, anexos, base de datos geográfica y respuesta a requerimientos.",
     h1: "Elaboración de Informes de Cumplimiento Ambiental (ICA)",
     intro: [
@@ -668,8 +668,8 @@ export const SERVICIOS = [
     esLinea: true,
     menu: "Estudios y licenciamiento",
     corto: "Estudios y licenciamiento",
-    title: "Licencia Ambiental y Estudio de Impacto | Grupo Sole",
-    description: "EIA, DAA, PMA, compensaciones e inversión del 1 %. Te acompañamos ante la ANLA y las CAR en todo el camino del licenciamiento ambiental.",
+    title: "Licencia Ambiental y Estudio de Impacto | Grupo SOLE",
+    description: "EIA, DAA, PMA, compensaciones e inversión del 1 %. Te acompañamos ante la ANLA y las CAR en todo el camino del licenciamiento ambiental.",
     h1: "Licenciamiento ambiental y estudios de impacto en Colombia",
     intro: [
       "Los proyectos que pueden causar impactos graves al ambiente necesitan una licencia ambiental antes de empezar.",
@@ -687,7 +687,7 @@ export const SERVICIOS = [
       ["¿Necesita DAA?", "Algunos proyectos deben presentar primero un Diagnóstico Ambiental de Alternativas, o pedir a la autoridad que se pronuncie sobre si lo necesitan."],
       ["Estudio de Impacto Ambiental", "Según los términos de referencia de la autoridad para ese sector."],
       ["Evaluación", "La autoridad revisa, visita el área y puede solicitar información adicional."],
-      ["Resolución", "Licencia con sus obligaciones, PMA, compensaciones e inversión del 1 % si aplica."],
+      ["Resolución", "Licencia con sus obligaciones, PMA, compensaciones e inversión del 1 % si aplica."],
       ["Seguimiento", "ICA, monitoreos y modificaciones de licencia si el proyecto cambia."],
     ],
     quien: [
@@ -706,7 +706,7 @@ export const SERVICIOS = [
       "Diagnóstico Ambiental de Alternativas (DAA) y solicitud de pronunciamiento (NDAA).",
       "Plan de Manejo Ambiental (PMA).",
       "Plan de gestión del riesgo para el manejo de vertimientos (PGRMV).",
-      "Compensación por pérdida de biodiversidad e inversión forzosa del 1 %.",
+      "Compensación por pérdida de biodiversidad e inversión forzosa del 1 %.",
       "Modificaciones y cesiones de licencia.",
       "Planes de abandono y cierre.",
     ],
@@ -736,7 +736,7 @@ export const SERVICIOS = [
     path: "/servicios/licenciamiento-ambiental/estudio-de-impacto-ambiental/",
     linea: "03",
     menu: "Estudio de Impacto Ambiental (EIA)",
-    title: "Estudio de Impacto Ambiental EIA | Grupo Sole",
+    title: "Estudio de Impacto Ambiental EIA | Grupo SOLE",
     description: "Elaboramos el Estudio de Impacto Ambiental (EIA) para licencia ambiental: línea base, evaluación de impactos, PMA y cartografía según la autoridad.",
     h1: "Estudio de Impacto Ambiental (EIA) para licencia ambiental",
     intro: [
@@ -786,7 +786,7 @@ export const SERVICIOS = [
     path: "/servicios/licenciamiento-ambiental/diagnostico-ambiental-de-alternativas/",
     linea: "03",
     menu: "Diagnóstico Ambiental de Alternativas (DAA)",
-    title: "Diagnóstico Ambiental de Alternativas DAA | Grupo Sole",
+    title: "Diagnóstico Ambiental de Alternativas DAA | Grupo SOLE",
     description: "Elaboramos el Diagnóstico Ambiental de Alternativas (DAA) o la solicitud para que la autoridad defina si tu proyecto lo necesita (NDAA).",
     h1: "Diagnóstico Ambiental de Alternativas (DAA)",
     intro: [
@@ -830,7 +830,7 @@ export const SERVICIOS = [
     path: "/servicios/licenciamiento-ambiental/plan-de-manejo-ambiental/",
     linea: "03",
     menu: "Plan de Manejo Ambiental (PMA)",
-    title: "Plan de Manejo Ambiental (PMA) | Grupo Sole",
+    title: "Plan de Manejo Ambiental (PMA) | Grupo SOLE",
     description: "Elaboramos planes de manejo ambiental con fichas, indicadores y seguimiento para obras, industria, hidrocarburos e infraestructura.",
     h1: "Plan de Manejo Ambiental (PMA)",
     intro: [
@@ -876,7 +876,7 @@ export const SERVICIOS = [
     path: "/servicios/licenciamiento-ambiental/plan-gestion-riesgo-vertimientos/",
     linea: "03",
     menu: "Plan de gestión del riesgo de vertimientos (PGRMV)",
-    title: "Plan de Gestión del Riesgo para Vertimientos PGRMV | Grupo Sole",
+    title: "Plan de Gestión del Riesgo para Vertimientos PGRMV | Grupo SOLE",
     description: "Elaboramos el Plan de gestión del riesgo para el manejo de vertimientos (PGRMV) según la Resolución 1514 de 2012.",
     h1: "Plan de gestión del riesgo para el manejo de vertimientos (PGRMV)",
     intro: [
@@ -917,18 +917,18 @@ export const SERVICIOS = [
   {
     path: "/servicios/licenciamiento-ambiental/compensaciones-inversion-1/",
     linea: "03",
-    menu: "Compensaciones e inversión del 1 %",
-    title: "Compensación Ambiental e Inversión del 1 % | Grupo Sole",
-    description: "Diseñamos y ejecutamos planes de compensación por pérdida de biodiversidad y de inversión forzosa del 1 % para proyectos licenciados.",
-    h1: "Compensación ambiental e inversión forzosa del 1 %",
+    menu: "Compensaciones e inversión del 1 %",
+    title: "Compensación Ambiental e Inversión del 1 % | Grupo SOLE",
+    description: "Diseñamos y ejecutamos planes de compensación por pérdida de biodiversidad y de inversión forzosa del 1 % para proyectos licenciados.",
+    h1: "Compensación ambiental e inversión forzosa del 1 %",
     intro: [
-      "Los proyectos licenciados que afectan ecosistemas deben compensar la pérdida de biodiversidad, y los que usan agua de fuentes naturales deben invertir al menos el 1 % del valor del proyecto en la recuperación de la cuenca.",
+      "Los proyectos licenciados que afectan ecosistemas deben compensar la pérdida de biodiversidad, y los que usan agua de fuentes naturales deben invertir al menos el 1 % del valor del proyecto en la recuperación de la cuenca.",
       "Diseñamos y ejecutamos el plan para que cumpla y además aporte valor real al territorio.",
     ],
     ficha: [
       ["Norma", "Ley 99 de 1993, art. 43 · Decreto 2099 de 2016"],
       ["Guía", "Manual de compensaciones del componente biótico (Minambiente)"],
-      ["Entregable", "Plan de compensación / plan de inversión del 1 %"],
+      ["Entregable", "Plan de compensación / plan de inversión del 1 %"],
       ["Aplica a", "Proyectos con licencia ambiental"],
     ],
     quien: [
@@ -937,7 +937,7 @@ export const SERVICIOS = [
       "Titulares con obligaciones de compensación o inversión pendientes.",
     ],
     riesgos: [
-      "Las obligaciones de compensación e inversión del 1 % pendientes se acumulan en el seguimiento.",
+      "Las obligaciones de compensación e inversión del 1 % pendientes se acumulan en el seguimiento.",
       "Planes mal formulados son devueltos por la autoridad y retrasan la ejecución.",
     ],
     incluye: [
@@ -955,9 +955,9 @@ export const SERVICIOS = [
     ],
     normas: n("ley99", "d2099", "d1076"),
     faqs: [
-      { q: "¿Qué proyectos deben hacer la inversión del 1 %?", a: "Los proyectos sujetos a licencia ambiental que usan agua tomada directamente de fuentes naturales, según el parágrafo del artículo 43 de la Ley 99 de 1993 y su reglamentación." },
+      { q: "¿Qué proyectos deben hacer la inversión del 1 %?", a: "Los proyectos sujetos a licencia ambiental que usan agua tomada directamente de fuentes naturales, según el parágrafo del artículo 43 de la Ley 99 de 1993 y su reglamentación." },
     ],
-    wa: "Hola, necesito asesoría sobre compensaciones ambientales o inversión del 1 %.",
+    wa: "Hola, necesito asesoría sobre compensaciones ambientales o inversión del 1 %.",
     relacionados: ["/servicios/licenciamiento-ambiental/", "/sectores/hidrocarburos/", "/servicios/cumplimiento-ambiental/informes-ica/"],
   },
 
@@ -968,11 +968,11 @@ export const SERVICIOS = [
     esLinea: true,
     menu: "Asesoría, auditoría y formación",
     corto: "Asesoría y auditoría",
-    title: "Asesoría y Auditoría Ambiental | Grupo Sole",
+    title: "Asesoría y Auditoría Ambiental | Grupo SOLE",
     description: "Due diligence ambiental, interventoría, respuesta a requerimientos y procesos sancionatorios, y capacitaciones ambientales para empresas.",
     h1: "Asesoría, auditoría y formación ambiental",
     intro: [
-      "Cuando hay una compra en camino, una obra que supervisar, un requerimiento sobre la mesa o un equipo que necesita saber qué hacer, lo que se necesita es criterio técnico rápido.",
+      "Cuando hay una cesión en camino, una obra que supervisar, un requerimiento sobre la mesa o un equipo que necesita saber qué hacer, lo que se necesita es criterio técnico rápido.",
       "Esta línea reúne los servicios en los que la experiencia evaluando expedientes marca la diferencia.",
     ],
     ficha: [
@@ -988,7 +988,7 @@ export const SERVICIOS = [
       "Equipos que necesitan formación práctica en sus obligaciones.",
     ],
     riesgos: [
-      "Heredar pasivos ambientales en una compra.",
+      "Heredar pasivos ambientales en una cesión.",
       "Responder un requerimiento sin soporte técnico y empeorar la situación.",
       "Personal que no conoce sus obligaciones y genera incumplimientos en campo.",
     ],
@@ -1021,27 +1021,27 @@ export const SERVICIOS = [
     path: "/servicios/asesoria-auditoria/due-diligence-ambiental/",
     linea: "04",
     menu: "Due diligence ambiental",
-    title: "Due Diligence Ambiental en Colombia | Grupo Sole",
-    description: "Due diligence ambiental para compras, cesiones y farm-in de proyectos con licencia, en especial hidrocarburos: expediente, PMA, ICA y contingencias.",
-    h1: "Due diligence ambiental para compra de empresas, predios y proyectos",
+    title: "Due Diligence Ambiental en Colombia | Grupo SOLE",
+    description: "Due diligence ambiental para cesiones y farm-in de proyectos con licencia, en especial hidrocarburos: expediente, PMA, ICA y contingencias.",
+    h1: "Due diligence ambiental para proyectos con licencia",
     intro: [
-      "Antes de comprar una empresa, un predio o un proyecto, verifica que no traiga pasivos: permisos vencidos, sanciones en curso, suelos contaminados u obligaciones pendientes.",
+      "Antes de recibir un proyecto con licencia, verifica que no traiga pasivos: permisos vencidos, sanciones en curso, suelos contaminados u obligaciones pendientes.",
       "En proyectos con licencia ambiental —con particular énfasis en exploración y producción de hidrocarburos— auditamos el expediente completo: licencia y modificaciones, planes de manejo, ICA, conceptos técnicos de seguimiento y requerimientos. Te entregamos un informe claro de riesgos, su posible impacto y cómo cerrarlos.",
     ],
     ficha: [
       ["Especialidad", "Exploración y producción de hidrocarburos"],
       ["Revisa", "Expediente ANLA, PMA, ICA, conceptos técnicos, obligaciones económicas"],
       ["Entregable", "Informe de hallazgos con nivel de riesgo y plan de cierre"],
-      ["Momento", "Antes de comprar, ceder, hacer farm-in o financiar"],
+      ["Momento", "Antes de ceder o recibir una licencia, hacer farm-in o financiar"],
     ],
     quien: [
-      "Operadoras que evalúan la compra, cesión o farm-in / farm-out de un bloque o campo.",
+      "Operadoras que evalúan la cesión o farm-in / farm-out de un bloque o campo.",
       "Inversionistas y financiadores que necesitan conocer el riesgo regulatorio de un activo.",
       "Compradores de empresas industriales o de predios con historia de uso.",
       "Titulares que quieren una auditoría preventiva antes de una visita de seguimiento.",
     ],
     riesgos: [
-      "Heredar obligaciones incumplidas de la licencia: compensaciones, inversión del 1 %, planes de abandono.",
+      "Heredar obligaciones incumplidas de la licencia: compensaciones, inversión del 1 %, planes de abandono.",
       "Procesos sancionatorios abiertos que pasan al nuevo titular o afectan el valor del activo.",
       "Permisos vencidos o caudales y vertimientos por fuera de lo autorizado.",
       "Pasivos de suelo o agua que cuestan más que el negocio.",
@@ -1050,7 +1050,7 @@ export const SERVICIOS = [
       "Revisión del expediente: licencia, modificaciones, cesiones y actos administrativos.",
       "Matriz de obligaciones con estado de cumplimiento y evidencias.",
       "Análisis de ICA radicados, conceptos técnicos y requerimientos abiertos.",
-      "Estado de compensaciones, inversión del 1 % y planes de abandono.",
+      "Estado de compensaciones, inversión del 1 % y planes de abandono.",
       "Procesos sancionatorios y medidas preventivas vigentes.",
       "Visita de campo cuando el alcance lo requiere.",
       "Informe ejecutivo con hallazgos por nivel de riesgo, costo estimado de cierre y recomendaciones.",
@@ -1064,18 +1064,18 @@ export const SERVICIOS = [
     ],
     normas: n("d1076", "ley99", "l1333", "d2099"),
     faqs: [
-      { q: "¿Cuánto tarda un due diligence ambiental?", a: "Depende del tamaño del expediente y del acceso a la información. Lo acordamos al definir el alcance, ajustado al calendario de la transacción." },
+      { q: "¿Cuánto tarda un due diligence ambiental?", a: "Depende del tamaño del expediente y del acceso a la información. Lo acordamos al definir el alcance, ajustado al calendario de la cesión." },
       { q: "¿Firman acuerdos de confidencialidad?", a: "Sí. Trabajamos bajo acuerdo de confidencialidad y la información se maneja solo para el propósito de la revisión." },
       { q: "¿Sirve para proyectos que no son de hidrocarburos?", a: "Sí. La metodología aplica a cualquier proyecto con licencia, PMA o permisos; en hidrocarburos tenemos especial experiencia." },
     ],
-    wa: "Hola, necesito un due diligence ambiental para una transacción.",
+    wa: "Hola, necesito un due diligence ambiental para una cesión.",
     relacionados: ["/sectores/hidrocarburos/", "/servicios/cumplimiento-ambiental/informes-ica/", "/servicios/asesoria-auditoria/requerimientos-y-sancionatorios/"],
   },
   {
     path: "/servicios/asesoria-auditoria/interventoria-ambiental/",
     linea: "04",
     menu: "Interventoría y auditoría ambiental",
-    title: "Interventoría y Auditoría Ambiental de Proyectos | Grupo Sole",
+    title: "Interventoría y Auditoría Ambiental de Proyectos | Grupo SOLE",
     description: "Verificamos en campo que obras y contratistas cumplan el PMA y los permisos, con informes periódicos e indicadores.",
     h1: "Interventoría y auditoría ambiental de proyectos",
     intro: [
@@ -1120,7 +1120,7 @@ export const SERVICIOS = [
     path: "/servicios/asesoria-auditoria/requerimientos-y-sancionatorios/",
     linea: "04",
     menu: "Requerimientos y procesos sancionatorios",
-    title: "Requerimientos y Procesos Sancionatorios Ambientales | Grupo Sole",
+    title: "Requerimientos y Procesos Sancionatorios Ambientales | Grupo SOLE",
     description: "Soporte técnico para responder requerimientos, medidas preventivas y procesos sancionatorios ambientales (Ley 1333 de 2009 y Ley 2387 de 2024).",
     h1: "Respuesta a requerimientos y procesos sancionatorios ambientales",
     intro: [
@@ -1173,7 +1173,7 @@ export const SERVICIOS = [
     path: "/servicios/asesoria-auditoria/capacitaciones/",
     linea: "04",
     menu: "Capacitaciones ambientales",
-    title: "Capacitaciones Ambientales para Empresas | Grupo Sole",
+    title: "Capacitaciones Ambientales para Empresas | Grupo SOLE",
     description: "Capacitaciones ambientales prácticas: residuos peligrosos, uso eficiente del agua y la energía, obligaciones de licencia y emergencias ambientales.",
     h1: "Capacitaciones ambientales para empresas",
     intro: [
@@ -1245,7 +1245,7 @@ export const OBLIGACIONES_SECTOR = [
   ["Construcción", "Plan de manejo ambiental de obra · aprovechamiento forestal · ocupación de cauce · residuos de construcción y demolición · control de material particulado"],
   ["Infraestructura vial", "Licencia o PMA según el proyecto · ICA · monitoreos de agua, aire y ruido · compensaciones"],
   ["Minería", "Licencia ambiental · PMA · ICA · monitoreos · compensación por pérdida de biodiversidad · plan de cierre"],
-  ["Hidrocarburos", "Licencia (ANLA) · PMA · ICA · monitoreos · inversión forzosa del 1 % · plan de abandono"],
+  ["Hidrocarburos", "Licencia (ANLA) · PMA · ICA · monitoreos · inversión forzosa del 1 % · plan de abandono"],
   ["Energía", "Licencia o PMA según capacidad · compensaciones · monitoreos bióticos · ICA"],
   ["Agroindustria", "Concesión de aguas · vertimientos · PUEAA · residuos, incluidos envases de agroquímicos"],
   ["Salud y laboratorios", "Residuos peligrosos (hospitalarios) · plan de gestión integral de residuos · vertimientos"],

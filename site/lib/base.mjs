@@ -3,16 +3,14 @@ import { readFileSync } from "node:fs";
 
 export const SITE = {
   url: "https://gruposole.com.co",
-  name: "Grupo Sole",
+  name: "Grupo SOLE",
   tagline: "Consultoría Ambiental",
   // Etiqueta de Google (Site Kit) del sitio original — no cambiar.
   gtag: "GT-PJS7FBKV",
   // WhatsApp principal (consultoría y soporte)
   wa: "573202336372",
-  waLabel: "320 233 6372",
   // WhatsApp de ventas de calentadores (botones "Comprar ahora" del sitio original)
   waSolar: "573202336372",
-  waSolarLabel: "320 233 6372",
 };
 
 const IMGS = JSON.parse(readFileSync(new URL("../imagenes.json", import.meta.url)));

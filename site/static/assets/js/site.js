@@ -1,4 +1,4 @@
-/* Grupo Sole · interacción mínima, sin dependencias. */
+/* Grupo SOLE · interacción mínima, sin dependencias. */
 (function () {
   "use strict";
   var WA = "573202336372";
@@ -11,8 +11,8 @@
     toggle.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.textContent = open ? "Cerrar" : "Menú";
       if (header) document.documentElement.style.setProperty("--nav-top", header.getBoundingClientRect().bottom + "px");
-      document.body.style.overflow = open ? "hidden" : "";
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && nav.classList.contains("open")) toggle.click();
@@ -112,7 +112,7 @@
       e.preventDefault();
       if (!form.reportValidity()) return;
       var d = new FormData(form);
-      var partes = ["Hola Grupo Sole, soy " + d.get("nombre") + (d.get("empresa") ? " de " + d.get("empresa") : "") + "."];
+      var partes = ["Hola Grupo SOLE, soy " + d.get("nombre") + (d.get("empresa") ? " de " + d.get("empresa") : "") + "."];
       if (d.get("cargo")) partes.push("Cargo: " + d.get("cargo") + ".");
       if (d.get("ciudad")) partes.push("Ciudad / región: " + d.get("ciudad") + ".");
       if (d.get("servicio")) partes.push("Necesito: " + d.get("servicio") + ".");
