@@ -6,7 +6,7 @@ export const GARANTIA = "1 año por defectos de fábrica";
 
 export const EQUIPOS = [
   {
-    id: "presurizado", foto: "foto-presurizado", galeria: [["foto-presurizado-inox", "Versión con tanque de acero inoxidable"], ["a-tubo", "Tubo de vacío con heat pipe de cobre"], ["/wp-content/uploads/2024/10/calentadores-presurizados-bogota.webp", "Tanque y entrada de los tubos"], ["/wp-content/uploads/2024/10/calentadores-presurizados-en-bogota.webp", "Remate inferior de los tubos"]], dib: "presurizado", tubos: 20, corto: "Presurizado", nombre: "Calentador solar presurizado", h1: `Calentador solar presurizado`,
+    id: "presurizado", foto: "foto-presurizado", galeria: [["foto-presurizado-inox", "Versión con tanque de acero inoxidable"], ["a-tubo", "Tubo de vacío con heat pipe de cobre"], ["d-pres-tanque", "Tanque y entrada de los tubos"], ["d-pres-base", "Remate inferior de los tubos"]], dib: "presurizado", tubos: 20, corto: "Presurizado", nombre: "Calentador solar presurizado", h1: `Calentador solar presurizado`,
     path: "/calentador-de-agua-solar-presurizado/", pdf: "/wp-content/uploads/2024/11/Calentador-de-agua-solar-presurizado.pdf",
     title: "Calentador solar de agua presurizado 100, 200 y 300 L | Grupo SOLE",
     description: "Calentador solar presurizado con tubos heat pipe: se conecta a la presión de tu red, hasta 6 bar. 100, 200 y 300 litros. Ficha técnica y cotización.",
@@ -23,7 +23,7 @@ export const EQUIPOS = [
     faqs: [["¿Necesita motobomba?", "No, si tu red ya tiene buena presión. Si el agua te llega de un tanque elevado con poca presión, puede convenirte el calentador por gravedad o una motobomba."], ["¿Funciona en días nublados y en clima frío?", "Sí, con menor rendimiento: los tubos de vacío aprovechan la radiación difusa y pierden poco calor. Para varios días nublados seguidos se recomienda una resistencia de respaldo."], ["¿Qué pasa si se rompe un tubo?", "El agua no se sale, porque no circula por los tubos. Se cambia el tubo dañado y el equipo sigue trabajando con los demás."], ["¿Cada cuánto se le hace mantenimiento?", "Una revisión al año: ánodo de magnesio, válvula de alivio, empaques, tubos y soporte."]],
   },
   {
-    id: "gravedad", foto: "foto-no-presurizado", galeria: [["foto-no-presurizado-frente", "Con tanque auxiliar"], ["/wp-content/uploads/2024/10/calentador-solar-despresurizado-bogota.webp", "Tanque auxiliar sobre el tanque principal"], ["/wp-content/uploads/2024/10/calentador-solar-despresurizado-grupo-sole.webp", "Base de los tubos"], ["hato-cordoba", "Instalado en un hato de Córdoba"]], dib: "gravedad", tubos: 20, corto: "No presurizado", nombre: "Calentador solar no presurizado", h1: "Calentador solar no presurizado",
+    id: "gravedad", foto: "foto-no-presurizado", galeria: [["foto-no-presurizado-frente", "Con tanque auxiliar"], ["d-nopres-auxiliar", "Tanque auxiliar sobre el tanque principal"], ["d-nopres-base", "Base de los tubos"], ["hato-cordoba", "Instalado en un hato de Córdoba"]], dib: "gravedad", tubos: 20, corto: "No presurizado", nombre: "Calentador solar no presurizado", h1: "Calentador solar no presurizado",
     path: "/calentador-de-agua-solar-sin-presion/", pdf: "/wp-content/uploads/2024/11/Calentador-de-agua-solar-despresurizado.pdf",
     title: "Calentador solar no presurizado 100, 200 y 300 L | Grupo SOLE",
     description: "Calentador solar no presurizado, por gravedad, para casas y fincas con tanque elevado. 100, 200 y 300 litros, sin bomba ni electricidad. Ficha técnica y cotización.",

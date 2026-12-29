@@ -37,4 +37,4 @@ b=np.clip(b*.9,0,.8)*(y>UP*Z-50);o=o*(1-b[...,None])+INK*b[...,None]
 # sello del panda en la tapa del tanque
 from panda_claro import pega
 o=np.clip(pega(o,(102*Z,(422+UP)*Z),78*Z),0,255).astype(np.uint8);cv2.imwrite('/tmp/arte.png',o)
-real=np.clip(pega(cv2.resize(im,None,fx=Z,fy=Z,interpolation=cv2.INTER_CUBIC).astype(f32),(102*Z,422*Z),78*Z,luz=.95),0,255).astype(np.uint8);cv2.imwrite('/tmp/real.png',real)
+real=np.clip(pega(cv2.resize(cv2.imread('/home/claude/ia/hd/original.png'),(w*Z,h*Z),interpolation=cv2.INTER_AREA).astype(f32),(102*Z,422*Z),78*Z,luz=.95),0,255).astype(np.uint8);cv2.imwrite('/tmp/real.png',real)
