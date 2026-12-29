@@ -6,7 +6,7 @@ export const GARANTIA = "1 año por defectos de fábrica";
 
 export const EQUIPOS = [
   {
-    id: "presurizado", dib: "presurizado", tubos: 20, corto: "Presurizado", nombre: "Calentador solar presurizado", h1: `Calentador solar presurizado`,
+    id: "presurizado", foto: "foto-presurizado", galeria: [["foto-presurizado-inox", "Versión con tanque de acero inoxidable"], ["a-tubo", "Tubo de vacío con heat pipe de cobre"], ["/wp-content/uploads/2024/10/calentadores-presurizados-bogota.webp", "Tanque y entrada de los tubos"], ["/wp-content/uploads/2024/10/calentadores-presurizados-en-bogota.webp", "Remate inferior de los tubos"]], dib: "presurizado", tubos: 20, corto: "Presurizado", nombre: "Calentador solar presurizado", h1: `Calentador solar presurizado`,
     path: "/calentador-de-agua-solar-presurizado/", pdf: "/wp-content/uploads/2024/11/Calentador-de-agua-solar-presurizado.pdf",
     title: "Calentador solar de agua presurizado 100, 200 y 300 L | Grupo SOLE",
     description: "Calentador solar presurizado con tubos heat pipe: se conecta a la presión de tu red, hasta 6 bar. 100, 200 y 300 litros. Ficha técnica y cotización.",
@@ -23,10 +23,10 @@ export const EQUIPOS = [
     faqs: [["¿Necesita motobomba?", "No, si tu red ya tiene buena presión. Si el agua te llega de un tanque elevado con poca presión, puede convenirte el calentador por gravedad o una motobomba."], ["¿Funciona en días nublados y en clima frío?", "Sí, con menor rendimiento: los tubos de vacío aprovechan la radiación difusa y pierden poco calor. Para varios días nublados seguidos se recomienda una resistencia de respaldo."], ["¿Qué pasa si se rompe un tubo?", "El agua no se sale, porque no circula por los tubos. Se cambia el tubo dañado y el equipo sigue trabajando con los demás."], ["¿Cada cuánto se le hace mantenimiento?", "Una revisión al año: ánodo de magnesio, válvula de alivio, empaques, tubos y soporte."]],
   },
   {
-    id: "gravedad", dib: "gravedad", tubos: 20, corto: "Sin presión", nombre: "Calentador solar sin presión", h1: `Calentador solar sin presión`,
+    id: "gravedad", foto: "foto-no-presurizado", galeria: [["foto-no-presurizado-frente", "Con tanque auxiliar"], ["/wp-content/uploads/2024/10/calentador-solar-despresurizado-bogota.webp", "Tanque auxiliar sobre el tanque principal"], ["/wp-content/uploads/2024/10/calentador-solar-despresurizado-grupo-sole.webp", "Base de los tubos"], ["hato-cordoba", "Instalado en un hato de Córdoba"]], dib: "gravedad", tubos: 20, corto: "No presurizado", nombre: "Calentador solar no presurizado", h1: "Calentador solar no presurizado",
     path: "/calentador-de-agua-solar-sin-presion/", pdf: "/wp-content/uploads/2024/11/Calentador-de-agua-solar-despresurizado.pdf",
-    title: "Calentador solar sin presión (por gravedad) 100 a 300 L | Grupo SOLE",
-    description: "Calentador solar por gravedad para casas y fincas con tanque elevado. 100, 200 y 300 litros, sin bomba ni electricidad. Ficha técnica y cotización.",
+    title: "Calentador solar no presurizado 100, 200 y 300 L | Grupo SOLE",
+    description: "Calentador solar no presurizado, por gravedad, para casas y fincas con tanque elevado. 100, 200 y 300 litros, sin bomba ni electricidad. Ficha técnica y cotización.",
     lema: "La opción más sencilla para fincas y casas con tanque elevado.",
     para: "Fincas, cabañas y casas con tanque elevado.",
     intro: "El agua entra a los tubos, se calienta con el sol y sube sola al tanque. La gravedad la lleva hasta la ducha. No necesita bomba ni electricidad.",
@@ -40,24 +40,24 @@ export const EQUIPOS = [
     faqs: [["¿Lo puedo conectar a la red del acueducto?", "Directo, no: la presión puede dañar el tanque. Se instala con un tanque auxiliar con flotador, que recibe el agua de la red y la entrega sin presión."], ["¿A qué altura debe quedar?", "Por encima de los puntos de uso. Entre más alto esté, mejor sale el agua en la ducha. Lo revisamos con fotos de tu cubierta."], ["¿Qué pasa si se rompe un tubo?", "Hay que cerrar la entrada y cambiarlo pronto, porque en este equipo el agua sí circula por los tubos."], ["¿Necesita mantenimiento?", "Sí, una vez al año: limpiar sedimentos del tanque y los tubos, y revisar empaques, flotador y venteo."]],
   },
   {
-    id: "precalentado", dib: "precalentado", tubos: 20, corto: "Precalentado", nombre: "Calentador solar precalentado", h1: "Calentador solar precalentado",
+    id: "precalentado", foto: "foto-precalentado", galeria: [["a-serpentin", "Serpentín de acero inoxidable 316"], ["a-punta", "Tubo de vacío"], ["a-soporte", "Soporte"]], dib: "precalentado", tubos: 20, corto: "Precalentado", nombre: "Calentador solar precalentado", h1: "Calentador solar precalentado",
     path: `${C}precalentado/`, pdf: "/fichas/calentador-solar-precalentado.pdf",
-    title: "Calentador solar precalentado con serpentín | Grupo SOLE",
+    title: "Calentador solar precalentado de 200 y 300 L | Grupo SOLE",
     description: "Calentador solar con serpentín de acero inoxidable 316: el agua de la red se calienta al instante, con presión y sin guardarse en el tanque.",
     lema: "Agua con presión que se calienta al pasar, sin quedarse guardada.",
     para: "Casas con red a presión que quieren agua siempre fresca.",
     intro: "El tanque guarda calor, no el agua que usas. El agua de la red pasa por un serpentín de acero inoxidable sumergido en el tanque caliente y llega a la ducha con la misma presión.",
     puntos: [["Agua fresca", "La que usas solo pasa por el serpentín."], ["Con presión", "La de tu red, con un tanque que trabaja sin presión."], ["Buen compañero", "Entrega agua tibia a tu calentador de gas o eléctrico, y gasta menos."]],
     pasos: [["Tubos de vacío", "Calientan el agua que llena el tanque."], ["Tanque", "Guarda el calor y trabaja sin presión."], ["Serpentín", "El agua limpia lo recorre y toma el calor."], ["Agua de la red", "Entra fría y con presión."], ["Agua caliente", "Sale con la presión de la red."], ["Tanque auxiliar", "Repone el agua que se evapora del tanque."]],
-    caps: ["300 L"], refs: ["Referencia"],
-    tabla: [["Tanque de referencia", "300 L"], ["Agua en todo el sistema", "Cerca de 400 L, entre tanque y tubos"]],
-    comun: [["Serpentín", "Acero inoxidable AISI 316, flexible"], ["Tubo de vacío", "58 × 1.800 mm, vidrio de 1,65 mm"], ["Emisividad del recubrimiento", "Menor al 8 % a 80 °C"], ["Temperatura del tanque", "55 a 95 °C en operación"], ["Presión del tanque", "Sin presión. Solo el serpentín recibe la de la red"], ["Soporte", "Acero inoxidable, aluminio o acero galvanizado"], ["Empaques", "Silicona de alta temperatura"], ["Otras capacidades", "Bajo pedido, según tu consumo"]],
+    caps: ["200 L", "300 L"], refs: [],
+    tabla: [["Capacidades", "200 y 300 L"], ["Agua en todo el sistema", "Cerca de 400 L en el equipo de 300 L, entre tanque y tubos"]],
+    comun: [["Serpentín", "Acero inoxidable AISI 316, flexible (la foto principal es de referencia)"], ["Tubo de vacío", "58 × 1.800 mm, vidrio de 1,65 mm"], ["Emisividad del recubrimiento", "Menor al 8 % a 80 °C"], ["Temperatura del tanque", "55 a 95 °C en operación"], ["Presión del tanque", "Sin presión. Solo el serpentín recibe la de la red"], ["Soporte", "Acero inoxidable, aluminio o acero galvanizado"], ["Empaques", "Silicona de alta temperatura"]],
     incluye: ["Tanque con serpentín", "Tubos de vacío y soporte", "Empaques de silicona"],
     opcional: ["Tanque auxiliar de 5 a 20 L, conexión de 3/4\"", "Resistencia de 1.500 a 2.500 W, conexión de 1\"", "Ánodo de magnesio de 22 × 300 mm", "Controlador de temperatura y nivel", "Válvula mezcladora termostática"],
     faqs: [["¿En qué se diferencia del presurizado?", "En el presurizado, el agua que usas se guarda en el tanque. En el precalentado, solo pasa por el serpentín y el tanque trabaja sin presión."], ["¿Lo puedo combinar con mi calentador de gas?", "Sí. Queda antes del calentador y le entrega el agua ya tibia. Hay que confirmar que tu calentador acepte agua precalentada."], ["¿Sale siempre a la misma temperatura?", "No. Depende del calor acumulado y del caudal. Una válvula mezcladora mantiene pareja la temperatura en la ducha."]],
   },
   {
-    id: "heatpipe", dib: "heatpipe", tubos: 20, corto: "Colector heat pipe", nombre: "Colector solar heat pipe", h1: "Colector solar heat pipe",
+    id: "heatpipe", foto: "foto-heat-pipe", galeria: [["a-sistema", "Con tanque, controlador y vaso de expansión"], ["a-heat-pipe", "Heat pipe de cobre dentro del tubo"], ["a-tanques", "Tanques de acumulación"]], dib: "heatpipe", tubos: 20, corto: "Colector heat pipe", nombre: "Colector solar heat pipe", h1: "Colector solar heat pipe",
     path: `${C}colector-heat-pipe/`, pdf: "/fichas/colector-solar-heat-pipe.pdf",
     title: "Colector solar heat pipe y sistema completo | Grupo SOLE",
     description: "Colector solar heat pipe para hoteles, industria y piscinas, con todo lo que necesita: tanque, bomba, controlador, vaso de expansión y válvulas.",
@@ -79,10 +79,10 @@ export const EQUIPOS = [
     faqs: [["¿Puedo comprar solo el colector?", "Sí. Antes revisamos tu tanque, tu bomba y tus válvulas, porque un colector sin las protecciones correctas puede sobrecalentarse."], ["¿Cuántos colectores necesito?", "Depende de los litros por día, la temperatura que buscas, la temperatura del agua fría y la radiación del sitio. Con esos datos hacemos el cálculo."], ["¿Sirve para piscinas?", "Sí. Se usa un intercambiador para que el agua con cloro no pase por el colector."], ["¿Qué pasa si se va la luz?", "La bomba se detiene y el colector se calienta. Por eso el vaso de expansión y la válvula de seguridad son obligatorios."]],
   },
   {
-    id: "baja", dib: "baja", tubos: 20, corto: "Colector sin presión", nombre: "Colector solar sin presión", h1: "Colector solar sin presión",
+    id: "baja", foto: "foto-colector-no-presurizado", galeria: [["foto-colector-modulos", "Varios módulos en fila"], ["foto-colector-una-cara", "Tubos a un solo lado"], ["p-mariposa-campo", "Montaje en campo"]], dib: "baja", tubos: 20, corto: "Colector no presurizado", nombre: "Colector solar no presurizado", h1: "Colector solar no presurizado",
     path: `${C}colector-sin-presion/`, pdf: "/fichas/colector-solar-sin-presion.pdf",
-    title: "Colector solar sin presión para gran volumen | Grupo SOLE",
-    description: "Colector solar de tubos de vacío sin presión, para calentar grandes volúmenes en hoteles, colegios, fábricas y piscinas con tanque abierto.",
+    title: "Colector solar no presurizado para gran volumen | Grupo SOLE",
+    description: "Colector solar de tubos de vacío no presurizado, para calentar grandes volúmenes en hoteles, colegios, fábricas y piscinas con tanque abierto.",
     lema: "Mucha agua caliente, con una inversión menor por litro.",
     para: "Hoteles, colegios, fábricas y piscinas con tanque abierto.",
     intro: "Un cabezal de acero inoxidable reparte el agua por los tubos de vacío. Varios módulos calientan juntos un tanque abierto. Es la forma sencilla de calentar volúmenes grandes a baja presión.",
@@ -98,28 +98,28 @@ export const EQUIPOS = [
 ];
 
 export const VALVULAS = [
-  ["alivio", "Alivio de presión y temperatura", "Se abre sola si el tanque pasa la presión o la temperatura segura. Nunca se tapa ni se reemplaza por un tapón.", "Conexión de 1/2\" o 3/4\". Presión de 0,5 a 1,0 MPa, según equipo.", ["Presurizado", "Colector heat pipe"]],
-  ["mezcla", "Mezcladora termostática", "Mezcla agua fría y caliente para que la ducha salga pareja y sin riesgo de quemaduras.", "Se gradúa a mano y va a la salida del tanque.", ["Todos"]],
-  ["cheque", "Cheque o antirretorno", "Deja pasar el agua en un solo sentido. Evita que el agua caliente se devuelva a la red.", "En la entrada de agua fría.", ["Presurizado", "Precalentado", "Colectores"]],
-  ["reductora", "Reductora de presión", "Baja la presión cuando la red o la motobomba superan lo que aguanta el equipo.", "Obligatoria si la red pasa de 6 bar.", ["Presurizado", "Precalentado"]],
-  ["corte", "De corte (bola)", "Cierra el paso para revisar el equipo sin dejar la casa sin agua.", "En la entrada y la salida. Nunca antes de una válvula de alivio.", ["Todos"]],
-  ["flotador", "De flotador", "Llena el tanque auxiliar y cierra cuando llega al nivel.", "Va dentro del tanque auxiliar.", ["Sin presión", "Precalentado"]],
-  ["solenoide", "Solenoide", "El controlador la abre y la cierra para llenar el tanque a la hora que quieras.", "Funciona con controlador.", ["Sin presión"]],
-  ["purga", "Purgador de aire", "Saca el aire que se acumula en la tubería y frena el agua.", "En el punto más alto del circuito.", ["Colectores"]],
-  ["vacio", "Rompe vacío", "Deja entrar aire cuando se vacía el tanque, para que no se deforme.", "En la parte alta del tanque.", ["Presurizado"]],
+  ["v-alivio", "Alivio de presión y temperatura", "Se abre sola si el tanque pasa la presión o la temperatura segura. Nunca se tapa ni se reemplaza por un tapón.", "Conexión de 1/2\" o 3/4\". Presión de 0,5 a 1,0 MPa, según equipo.", ["Presurizado"]],
+  ["v-seguridad", "De seguridad", "Descarga el fluido si sube la presión del circuito cerrado.", "Sin ninguna llave de corte entre ella y el colector.", ["Colector heat pipe"]],
+  ["v-mezcladora", "Mezcladora termostática", "Mezcla agua fría y caliente para que la ducha salga pareja y sin riesgo de quemaduras.", "Se gradúa a mano. En la foto, el cartucho con la perilla.", ["Todos"]],
+  ["v-cheque", "Cheque o antirretorno", "Deja pasar el agua en un solo sentido. Evita que el agua caliente se devuelva a la red.", "En la entrada de agua fría.", ["Presurizado", "Precalentado", "Colectores"]],
+  ["v-corte", "De corte (bola)", "Cierra el paso para revisar el equipo sin dejar la casa sin agua.", "En la entrada y la salida. Nunca antes de una válvula de alivio.", ["Todos"]],
+  ["v-solenoide", "Solenoide", "El controlador la abre y la cierra para llenar el tanque a la hora que quieras.", "Funciona con controlador.", ["No presurizado"]],
+  ["v-flotador", "De flotador", "Llena el tanque auxiliar y cierra cuando llega al nivel.", "Va dentro del tanque auxiliar.", ["No presurizado", "Precalentado"]],
+  ["v-purgador", "Purgador de aire", "Saca el aire que se acumula en la tubería y frena el agua.", "En el punto más alto del circuito.", ["Colectores"]],
 ];
-
-export const ACCESORIOS = [["Controladores", "Temperatura, nivel, hora de llenado y resistencia."], ["Resistencias eléctricas", "Respaldo de 1.500 a 2.500 W."], ["Tubos de vacío", "Repuesto de 58 × 1.800 mm, con o sin heat pipe."], ["Ánodos de magnesio", "Protegen el tanque. Se revisan cada año."], ["Tanques auxiliares", "De 5 a 20 L, con flotador."], ["Soportes", "Para cubierta plana, inclinada o teja."], ["Tanques de acumulación", "Con o sin serpentín, para colectores."], ["Empaques y tapas", "Silicona de alta temperatura."]];
+export const VALVULAS_MAS = [["Reductora de presión", "Baja la presión cuando la red o la motobomba superan lo que aguanta el equipo. Obligatoria si la red pasa de 6 bar."], ["Rompe vacío", "Deja entrar aire cuando se vacía el tanque, para que no se deforme."]];
+export const ACCESORIOS = [["a-tubo", "Tubos con heat pipe", "Repuesto de 58 × 1.800 mm para equipos presurizados."], ["a-punta", "Tubos de vacío", "Repuesto de 58 × 1.800 mm para equipos no presurizados."], ["a-soporte", "Soportes", "Para cubierta plana, inclinada o teja."], ["a-tanques", "Tanques de acumulación", "Con o sin serpentín, para colectores."], ["a-serpentin", "Serpentines", "Acero inoxidable 316 para equipos precalentados."], ["p-control", "Controladores", "Temperatura, nivel, hora de llenado y resistencia."]];
+export const ACCESORIOS_MAS = [["Resistencias eléctricas", "Respaldo de 1.500 a 2.500 W."], ["Ánodos de magnesio", "Protegen el tanque. Se revisan cada año."], ["Tanques auxiliares", "De 5 a 20 L, con flotador."], ["Empaques y tapas", "Silicona de alta temperatura."]];
 
 export const PISCINA = {
   path: "/climatizacion-solar-de-piscinas/",
   pasos: [["Colector de polipropileno", "El sol calienta el agua de la piscina a su paso."], ["Subida", "El agua ya filtrada va al techo."], ["Bomba", "Muchas veces sirve la misma del filtro."], ["Filtro", "Limpia el agua antes de llegar al colector."], ["Controlador", "Manda el agua al colector solo cuando hay calor que ganar."], ["Retorno tibio", "Devuelve el agua a la piscina."], ["Piscina con manta", "La manta térmica guarda el calor en la noche."]],
   tecs: [
-    ["Polipropileno", "El más usado en piscinas. El agua con cloro pasa directo por el colector.", "Clima cálido y templado", true],
-    ["Mariposa", "Tubos de vacío a ambos lados de un cabezal. Rinde más por metro cuadrado.", "Clima frío o poco espacio"],
-    ["Heat pipe", "Circuito cerrado con intercambiador. Sirve también para duchas y jacuzzi.", "Piscina y agua caliente a la vez"],
-    ["Placa plana", "Panel con vidrio, resistente y de larga vida.", "Cubiertas a la vista"],
-    ["Bomba de calor", "Toma calor del aire con electricidad. Es el respaldo del sistema solar.", "Temperatura fija todo el año"],
+    ["t-polipropileno", "Polipropileno", "El más usado en piscinas. El agua con cloro pasa directo por el colector.", "Clima cálido y templado", true],
+    ["t-mariposa", "Mariposa", "Tubos de vacío a ambos lados de un cabezal. Rinde más por metro cuadrado.", "Clima frío o poco espacio"],
+    ["t-heat-pipe", "Heat pipe", "Circuito cerrado con intercambiador. Sirve también para duchas y jacuzzi.", "Piscina y agua caliente a la vez"],
+    ["t-placa", "Placa plana", "Panel con vidrio, resistente y de larga vida.", "Cubiertas a la vista"],
+    ["t-bomba", "Bomba de calor", "Toma calor del aire con electricidad. Es el respaldo del sistema solar.", "Temperatura fija todo el año"],
   ],
   faqs: [["¿Cuántos colectores necesita mi piscina?", "Como guía, el área de colectores va de la mitad al total del área de la piscina. Depende del clima, el viento, la temperatura que buscas y si usas manta térmica."], ["¿Sirve la bomba que ya tengo?", "En muchos casos sí. Revisamos su potencia, la altura del techo y la distancia para confirmarlo."], ["¿Por qué recomiendan la manta térmica?", "Porque una piscina pierde la mayor parte del calor por evaporación, sobre todo de noche. Con manta se necesitan menos colectores."], ["¿Funciona en clima frío?", "Sí, con tubos de vacío y manta. Si quieres una temperatura fija todo el año, se agrega una bomba de calor."]],
 };

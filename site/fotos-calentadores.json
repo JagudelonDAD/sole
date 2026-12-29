@@ -1,0 +1,190 @@
+{
+"a-heat-pipe": [
+584,
+405
+],
+"a-punta": [
+720,
+520
+],
+"a-serpentin": [
+636,
+360
+],
+"a-sistema": [
+720,
+520
+],
+"a-soporte": [
+720,
+520
+],
+"a-tanques": [
+720,
+520
+],
+"a-tubo": [
+720,
+520
+],
+"entrada-arte-m": [
+800,
+1012
+],
+"entrada-arte": [
+1300,
+1644
+],
+"entrada-real-m": [
+800,
+1012
+],
+"entrada-real": [
+1300,
+1644
+],
+"foto-colector-modulos": [
+720,
+520
+],
+"foto-colector-no-presurizado": [
+1000,
+642
+],
+"foto-colector-una-cara": [
+720,
+520
+],
+"foto-heat-pipe": [
+732,
+766
+],
+"foto-no-presurizado-frente": [
+720,
+520
+],
+"foto-no-presurizado-lado": [
+720,
+520
+],
+"foto-no-presurizado": [
+934,
+743
+],
+"foto-precalentado": [
+808,
+835
+],
+"foto-presurizado-inox": [
+911,
+817
+],
+"foto-presurizado": [
+932,
+829
+],
+"hato-3d": [
+720,
+936
+],
+"hato-agua": [
+480,
+848
+],
+"hato-cordoba-m": [
+760,
+570
+],
+"hato-cordoba": [
+1200,
+900
+],
+"p-casa": [
+800,
+600
+],
+"p-colectores-piscina": [
+800,
+600
+],
+"p-conjunto": [
+800,
+457
+],
+"p-control": [
+339,
+375
+],
+"p-finca": [
+800,
+600
+],
+"p-manta": [
+569,
+486
+],
+"p-mariposa-campo": [
+640,
+480
+],
+"p-polipropileno-techo": [
+574,
+479
+],
+"panda": [
+360,
+430
+],
+"t-bomba": [
+600,
+434
+],
+"t-heat-pipe": [
+600,
+434
+],
+"t-mariposa": [
+600,
+434
+],
+"t-placa": [
+600,
+434
+],
+"t-polipropileno": [
+600,
+434
+],
+"v-alivio": [
+720,
+520
+],
+"v-cheque": [
+720,
+520
+],
+"v-corte": [
+720,
+520
+],
+"v-flotador": [
+720,
+520
+],
+"v-mezcladora": [
+720,
+520
+],
+"v-purgador": [
+720,
+520
+],
+"v-seguridad": [
+720,
+520
+],
+"v-solenoide": [
+720,
+520
+]
+}

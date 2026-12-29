@@ -13,3 +13,11 @@ with sync_playwright() as p:
         sob=g.evaluate("[...document.querySelectorAll('.pg')].map(p=>{const t=p.querySelector('.pie').getBoundingClientRect().top;return Math.round(t-Math.max(...[...p.children].filter(c=>!c.classList.contains('pie')).map(c=>c.getBoundingClientRect().bottom)))})")
         g.pdf(path=R+'/site/static'+d,prefer_css_page_size=True,print_background=True);print(i,'espacio libre por página (px):',sob)
     b.close()
+# Vistas de cada página para verlas dentro del sitio
+import subprocess,glob
+from PIL import Image
+os.makedirs(R+'/site/static/fichas/vista',exist_ok=True)
+for i,d in json.load(open(R+'/dist-fichas/lista.json')):
+    subprocess.run(['pdftoppm','-r','130','-png',R+'/site/static'+d,'/tmp/_f'],check=True)
+    for k,f in enumerate(sorted(glob.glob('/tmp/_f-*.png')),1):
+        Image.open(f).convert('RGB').save(f'{R}/site/static/fichas/vista/{i}-{k}.webp',quality=82);os.remove(f)
