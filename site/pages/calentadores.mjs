@@ -8,7 +8,7 @@ const VAL = `${LINEA}valvulas-y-accesorios/`, MAN = `${LINEA}mantenimiento/`, A 
 const DIM = JSON.parse(readFileSync(new URL("../fotos-calentadores.json", import.meta.url)));
 /** Foto real de la línea (assets/calentadores) o del sitio anterior (/wp-content/…). */
 const pic = (n, alt, eager = false) => (n[0] === "/" ? img(n, alt) : `<img src="${A}${n}.webp" width="${DIM[n][0]}" height="${DIM[n][1]}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" alt="${esc(alt)}">`);
-const galeria = (g) => `<div class="c-gal">${g.map(([n, t]) => `<figure${/^(foto|[avtd])-/.test(n) || n[0] === "/" ? "" : ' class="ll"'}>${pic(n, t)}<figcaption>${t}</figcaption></figure>`).join("")}</div>`;
+const galeria = (g) => `<div class="c-gal">${g.map(([n, t]) => `<figure${/^(foto|[avt])-/.test(n) || n[0] === "/" ? "" : ' class="ll"'}>${pic(n, t)}<figcaption>${t}</figcaption></figure>`).join("")}</div>`;
 const paginas = (e) => Array.from({ length: e.adic ? 3 : 2 }, (_, i) => `/fichas/vista/${e.id}-${i + 1}.webp`);
 // Uniones de la fuente Sole Ola
 const u = (t) => t.replace(/\{(\w+)\}/g, '<b class="u">$1</b>');
