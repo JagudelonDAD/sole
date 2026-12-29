@@ -35,6 +35,6 @@ o=F*(1-M[...,None])+bg*M[...,None]
 k=(M>.5).astype(np.uint8);b=cv2.GaussianBlur(cv2.morphologyEx(k,cv2.MORPH_GRADIENT,np.ones((3,3),np.uint8)).astype(f32),(0,0),.9)
 b=np.clip(b*.9,0,.8)*(y>UP*Z-50);o=o*(1-b[...,None])+INK*b[...,None]
 # sello del panda en la tapa del tanque
-from sello import pega
-o=np.clip(pega(o,(98*Z,(423+UP)*Z),50*Z,55*Z),0,255).astype(np.uint8);cv2.imwrite('/tmp/arte.png',o)
-real=np.clip(pega(cv2.resize(im,None,fx=Z,fy=Z,interpolation=cv2.INTER_CUBIC).astype(f32),(98*Z,423*Z),50*Z,55*Z,luz=.93),0,255).astype(np.uint8);cv2.imwrite('/tmp/real.png',real)
+from panda_claro import pega
+o=np.clip(pega(o,(97*Z,(423+UP)*Z),102*Z),0,255).astype(np.uint8);cv2.imwrite('/tmp/arte.png',o)
+real=np.clip(pega(cv2.resize(im,None,fx=Z,fy=Z,interpolation=cv2.INTER_CUBIC).astype(f32),(97*Z,423*Z),102*Z,luz=.95),0,255).astype(np.uint8);cv2.imwrite('/tmp/real.png',real)
