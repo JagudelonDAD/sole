@@ -27,7 +27,8 @@ export const ORGANIZACION = {
 const MENU = [
   ["Inicio", "/", (p) => p === "/"],
   ["Consultoría ambiental", "/servicios/", (p) => /^\/(servicios|sectores|recursos|diagnostico-ambiental)\//.test(p)],
-  ["Solar térmica", "/#termica", (p) => /^\/calentador/.test(p)],
+  ["Calentadores solares", "/calentadores-de-agua-solares/", (p) => /^\/calentador/.test(p)],
+  ["Piscinas", "/climatizacion-solar-de-piscinas/", (p) => /^\/climatizacion/.test(p)],
   ["Fotovoltaica", "/#fotovoltaica", (p) => p === "/energia-solar/"],
   ["Aguas residuales", "/#aguas", () => false],
   ["Agua lluvia", "/#lluvia", () => false],
@@ -48,6 +49,8 @@ const PIE = [
   ["Hidrocarburos", "/sectores/hidrocarburos/"],
   ["Sectores", "/sectores/"],
   ["Calentadores solares", "/calentadores-de-agua-solares/"],
+  ["Piscinas", "/climatizacion-solar-de-piscinas/"],
+  ["Mantenimiento de calentadores", "/calentadores-de-agua-solares/mantenimiento/"],
   ["Energía solar", "/energia-solar/"],
   ["Autodiagnóstico", "/diagnostico-ambiental/"],
   ["Recursos", "/recursos/"],
@@ -162,7 +165,7 @@ ${page.noindex ? "" : `<link rel="canonical" href="${url}">`}
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/sole-ola.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=${page.version}">
+<link rel="stylesheet" href="/assets/css/site.css?v=${page.version}">${page.css ? `\n<link rel="stylesheet" href="/assets/css/${page.css}.css?v=${page.version}">` : ""}
 <script type="application/ld+json">${schemaGraph(page)}</script>
 <!-- Etiqueta de Google (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.gtag}"></script>
@@ -175,7 +178,7 @@ ${breadcrumbs(page.crumbs)}
 ${page.body}
 </main>
 ${footer()}
-<script src="/assets/js/site.js?v=${page.version}" defer></script>
+<script src="/assets/js/site.js?v=${page.version}" defer></script>${page.js ? `<script src="/assets/js/${page.js}.js?v=${page.version}" defer></script>` : ""}
 </body>
 </html>
 `;

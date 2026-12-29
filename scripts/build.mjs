@@ -13,6 +13,7 @@ import inicio from "../site/pages/inicio.mjs";
 import * as generales from "../site/pages/generales.mjs";
 import * as sect from "../site/pages/sectores.mjs";
 import * as solar from "../site/pages/solar.mjs";
+import * as cal from "../site/pages/calentadores.mjs";
 import { DUE_DILIGENCE } from "../site/pages/due-diligence.mjs";
 import { SITE } from "../site/lib/base.mjs";
 
@@ -36,9 +37,11 @@ const PAGINAS = [
   generales.glosario,
   generales.privacidad,
   solar.energiaSolar,
-  solar.calentadores,
-  solar.presurizado,
-  solar.despresurizado,
+  cal.linea,
+  ...cal.equipos,
+  cal.piscinas,
+  cal.valvulas,
+  cal.mantenimiento,
   generales.noEncontrada,
 ];
 
@@ -89,6 +92,8 @@ writeFileSync(join(DIST, "assets/img/halos.svg"), halos());
 const version = createHash("sha1")
   .update(readFileSync(join(STATIC, "assets/css/site.css")))
   .update(readFileSync(join(STATIC, "assets/js/site.js")))
+  .update(readFileSync(join(STATIC, "assets/css/calentadores.css")))
+  .update(readFileSync(join(STATIC, "assets/js/calentadores.js")))
   .digest("hex")
   .slice(0, 8);
 
