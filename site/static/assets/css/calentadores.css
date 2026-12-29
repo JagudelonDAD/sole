@@ -13,7 +13,7 @@
 .c-hero{position:relative;min-height:min(880px,100svh);display:flex;align-items:flex-end;padding:140px var(--g) 64px;isolation:isolate;overflow:hidden;--x:27%;--y:60%;--r:0px}
 .c-esc{position:absolute;inset:0 0 0 auto;width:57%;z-index:-1}.c-esc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:0 72%}
 .c-real{clip-path:circle(var(--r) at var(--x) var(--y))}.c-aro{position:absolute;left:var(--x);top:var(--y);width:calc(var(--r)*2);height:calc(var(--r)*2);translate:-50% -50%;border:4px solid #1D2038;box-shadow:0 0 0 5px #FFF4DA;border-radius:50%;pointer-events:none}
-.c-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#15172B 42.6%,#15172bb0 45%,#15172b00 50%)}.c-esc{z-index:-2}
+.c-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#15172B 43.4%,#15172bcc 45.2%,#15172b66 47%,#15172b00 50%)}.c-esc{z-index:-2}
 .c-txt{max-width:min(640px,42vw)}.c-txt>p{font-size:clamp(18px,1.6vw,22px);margin-top:20px;max-width:24em}.c-pag .c-dat{display:flex;flex-wrap:wrap;gap:16px 34px;margin-top:42px;padding-top:24px;border-top:1px solid #4a4f86;max-width:500px}.c-dat strong{display:block;font:600 27px/1.2 'Sole Ola',Figtree,sans-serif;color:var(--sol)}
 @property --r{syntax:"<length>";inherits:true;initial-value:0px}
 .c-hero{animation:lente 11s 1.4s ease-in-out infinite}.c-hero.mano{animation:none;--r:130px}@keyframes lente{0%,100%{--o:0;--r:0px;--x:14%;--y:58%}12%{--o:1;--r:130px;--x:16%;--y:58%}50%{--o:1;--r:150px;--x:50%;--y:66%}80%{--o:1;--r:130px;--x:76%;--y:74%}92%{--o:0;--r:0px;--x:76%;--y:74%}}
@@ -61,4 +61,4 @@
 @media(max-width:620px){.c-card,.c-card.g{grid-column:1/-1}.c-card.g .c-im svg,.c-im svg{height:230px}.nu text{font-size:21px}.nu circle{r:18px}.pr{padding:6px;border-radius:20px}.c-tw{padding:4px 18px}}
 @media(prefers-reduced-motion:reduce){.c-pag *,.c-hero{animation:none!important;transition:none!important}.c-hero{--r:110px;--o:1}}
 .c-duo>a>.c-sim,.c-duo>a>img{margin-inline:0}.c-claro .c-cab+.c-tw,.c-claro .c-cab+.c-tec{margin-top:34px}.c-aro{opacity:var(--o,0)}.c-hero.mano{--o:1}@property --o{syntax:"<number>";inherits:true;initial-value:0}
-@media(min-width:861px){.c-inicio .c-hero h1{font-size:clamp(40px,5.2vw,86px)}}
+@media(min-width:861px){.c-inicio .c-hero h1{font-size:clamp(40px,4.9vw,86px)}}
