@@ -1,0 +1,14 @@
+// Escenas de "Cómo funciona": foto real en pop art suave, flechas del agua y números que siguen la leyenda.
+const F = "c", C = "h"; // c = fría, h = caliente
+const E = {
+  presurizado: { alt: "Calentador presurizado con sus partes numeradas y un recuadro del interior del tubo", n: [[900, 470], [955, 800], [446, 400], [780, 262], [420, 92], [690, 62]], f: [[F, "M740 262 C680 258 630 262 575 285"], [C, "M520 172 C555 130 600 95 645 72"]] },
+  gravedad: { alt: "Dos calentadores no presurizados junto a un tanque elevado, con sus partes numeradas", n: [[1190, 725], [672, 640], [800, 478], [838, 300], [150, 235], [452, 700]], f: [[C, "M1130 770 C1040 690 950 620 850 562"], [F, "M700 612 C790 680 880 755 975 835"], [C, "M505 560 L505 790"], [F, "M290 190 C400 190 440 195 505 200"]] },
+  precalentado: { alt: "Calentador precalentado con el serpentín de cobre en un recuadro", n: [[1060, 660], [905, 372], [565, 800], [330, 560], [1235, 345], [842, 268]], f: [[F, "M375 548 C425 525 455 490 490 440"], [C, "M1010 392 C1070 385 1130 372 1190 352"]] },
+  heatpipe: { alt: "Colectores en la azotea y cuarto de tanques, con sus partes numeradas", n: [[360, 560], [655, 215], [740, 560], [880, 262], [1290, 815], [975, 880], [868, 800]], f: [[C, "M545 262 C610 225 700 235 758 318"]] },
+  baja: { alt: "Colectores no presurizados en una azotea con el tanque en un recuadro", n: [[830, 690], [690, 300], [1140, 205], [1330, 500], [250, 330], [1330, 90]], f: [[C, "M590 470 C620 350 760 230 890 205"], [F, "M1270 372 C1340 480 1330 620 1240 720"]] },
+};
+export const PISC = { alt: "Conjunto con colectores en el techo y piscina cubierta con manta, con las partes numeradas", h: 800, n: [[330, 395], [395, 590], [640, 690], [520, 700], [575, 575], [700, 470], [1010, 590]], f: [[F, "M770 735 C640 775 450 760 415 640"], [F, "M392 545 L382 500"], [C, "M600 420 C690 420 760 470 800 540"]] };
+export const escena = (id, e = E[id], src = `/assets/calentadores/e-${id}.webp`) => {
+  const H = e.h || 1050;
+  return `<div class="c-esq"><img src="${src}" width="1400" height="${H}" loading="lazy" decoding="async" alt="${e.alt}"><svg viewBox="0 0 1400 ${H}" aria-hidden="true"><defs>${[["c", "#6EC3F0"], ["h", "#F5A03A"]].map(([k, c]) => `<marker id="${id}-${k}" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M1 1 9 5 1 9Z" fill="${c}" stroke="#1D2038" stroke-width="1" stroke-linejoin="round"/></marker>`).join("")}</defs>${e.f.map(([k, d]) => `<path d="${d}" fill="none" stroke="#1D2038" stroke-width="25" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${k === "c" ? "#6EC3F0" : "#F5A03A"}" stroke-width="16" stroke-linecap="round" marker-end="url(#${id}-${k})"/>`).join("")}</svg>${e.n.map(([x, y], i) => `<b style="left:${(x / 14).toFixed(1)}%;top:${((y / H) * 100).toFixed(1)}%">${i + 1}</b>`).join("")}</div>`;
+};

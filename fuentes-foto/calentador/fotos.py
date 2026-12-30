@@ -1,8 +1,8 @@
 # Fotos de producto: borra marcas ajenas, pone el panda y exporta a assets/calentadores
-import cv2,numpy as np
+import cv2,re,numpy as np
 from PIL import Image
 import panda_claro as PC
-f32=np.float32;D='../../site/static/assets/calentadores/'
+f32=np.float32;D='../../site/static/assets/calentadores/';F='fichas/'   # las de fondo blanco son para las fichas técnicas
 HD='/home/claude/ia/hd/';Q=2   # fotos ampliadas x4 con Real-ESRGAN (ver mejora.md); coordenadas en la escala original x Q
 L=lambda n:cv2.imread(HD+n+'.png')
 osc=PC.S.copy();p=np.array(Image.open('../../site/static/wp-content/uploads/2024/02/grupo-sole-panda.png').convert('RGBA').crop(Image.open('../../site/static/wp-content/uploads/2024/02/grupo-sole-panda.png').convert('RGBA').getbbox())).astype(f32)
@@ -31,16 +31,16 @@ def recorta(im,mar=44):
 def sale(n,im,w=1400,q=82):
     i=Image.fromarray(cv2.cvtColor(im,cv2.COLOR_BGR2RGB));
     if i.width>w:i=i.resize((w,round(i.height*w/i.width)),Image.LANCZOS)
-    i.save(D+n+'.webp',quality=q);print(n,i.size);return i
+    i.save((F if re.match('foto-|[at]-|v-(ali|seg|sol|mez)',n) and n!='a-heat-pipe' else D)+n+'.webp',quality=q);print(n,i.size);return i
 def pres():
     a=L('pres-blanco');a=borra(a,[(606,100),(822,72),(824,166),(608,190)]);a=borra(a,[(880,100),(922,95),(924,166),(882,170)])
-    return panda(a,(1008,131),84,.72,True)
+    return a
 def inox():
-    a=L('pres-inox');a=borra(a,[(618,96),(856,58),(860,146),(622,178)]);return panda(a,(1031,106),66,.62)
+    a=L('pres-inox');a=borra(a,[(618,96),(856,58),(860,146),(622,178)]);return a
 R={'foto-presurizado':recorta(blanco(pres())),'foto-presurizado-inox':recorta(blanco(inox()))}
-a=L('nopres');a=borra(a,[(966,150),(1026,150),(1026,214),(966,214)],12);R['foto-no-presurizado']=recorta(blanco(panda(a,(995,184),62,.8),240))
-a=L('precal');R['foto-precalentado']=recorta(blanco(panda(a,(735,236),84,1)))
-a=L('heatpipe');a=borra(a,[(352,61),(446,68),(446,97),(364,94)],10);R['foto-heat-pipe']=recorta(blanco(panda(a,(505,91),26,1,cor=.12)))
+a=L('nopres');a=borra(a,[(966,150),(1026,150),(1026,214),(966,214)],12);R['foto-no-presurizado']=recorta(blanco(a,240))
+a=L('precal');R['foto-precalentado']=recorta(blanco(a))
+a=L('heatpipe');a=borra(a,[(352,61),(446,68),(446,97),(364,94)],10);R['foto-heat-pipe']=recorta(blanco(a))
 R['foto-colector-no-presurizado']=recorta(blanco(L('baja')))
 v=L('valvulas');h2,w2=v.shape[0]//2,v.shape[1]//2
 def marco(im,W=1080,H=780,mar=60):
@@ -59,7 +59,6 @@ import subprocess
 E='/tmp/eco/'
 def Z(s,n,w=1400): o[n]=sale(n,cv2.imread(HD+s+'.png'),w)
 Q=2;ha=cv2.resize(cv2.imread(HD+'hato.png'),(2560,1920),interpolation=cv2.INTER_AREA)
-ha=panda(ha,(603,536),66,.56);ha=panda(ha,(371,363),42,.46,True)
 o['hato-cordoba']=sale('hato-cordoba',ha,1600,80);sale('hato-cordoba-m',ha,800,78)
 for s,n in(('p46-003','p-colectores-piscina'),('p12-004','p-polipropileno-techo'),('p8-004','p-casa'),('p40-000','p-finca'),('p22-004','p-mariposa-campo'),('p16-003','p-manta'),('p12-003','p-control'),('p9-000','p-conjunto')): Z(s,n)
 def alfa(a,b,n):
