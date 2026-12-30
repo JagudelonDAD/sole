@@ -36,7 +36,7 @@ const VIDEO = {
   piscina: ["Sigue el recorrido del agua", "De la piscina al filtro, del filtro al techo, y de vuelta tibia."],
 };
 const video = (id, nombre) => `<section class="c-sec c-v3d" id="video"><div>${h2(VIDEO[id][0])}<p>${VIDEO[id][1]}</p><p class="c-nota">Modelo 3D ilustrativo, de medio minuto. Agrandamos algunas piezas para que se vean mejor.</p></div><video controls playsinline preload="none" poster="${A}video-${id}.webp" width="864" height="1080" src="${A}video-${id}.mp4" aria-label="Video 3D: ${esc(nombre)}"></video></section>`;
-const videoSchema = (id, nombre) => ({ "@type": "VideoObject", name: `${nombre}: cómo es por dentro`, description: VIDEO[id][1], thumbnailUrl: `${SITE.url}${A}video-${id}.webp`, contentUrl: `${SITE.url}${A}video-${id}.mp4`, uploadDate: "2026-12-30T08:00:00-05:00", duration: "PT31S" });
+const videoSchema = (id, nombre) => ({ "@type": "VideoObject", name: `${nombre}: cómo es por dentro`, description: VIDEO[id][1], thumbnailUrl: `${SITE.url}${A}video-${id}.webp`, contentUrl: `${SITE.url}${A}video-${id}.mp4`, uploadDate: "2026-12-30T08:00:00-05:00", duration: id === "presurizado" ? "PT33S" : "PT31S" });
 
 /* ───────── Página principal ───────── */
 const FAQ_L = [
