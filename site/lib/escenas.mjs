@@ -3,7 +3,7 @@ const F = "c", C = "h"; // c = fría, h = caliente
 const E = {
   presurizado: { alt: "Calentador presurizado con sus partes numeradas y un recuadro del interior del tubo", n: [[900, 470], [895, 795], [446, 400], [780, 262], [420, 92], [690, 62]], f: [[F, "M740 262 C680 258 630 262 575 285"], [C, "M520 172 C555 130 600 95 645 72"]] },
   gravedad: { alt: "Dos calentadores no presurizados junto a un tanque elevado, con sus partes numeradas", n: [[1190, 725], [672, 640], [800, 478], [838, 300], [150, 235], [452, 700]], f: [[C, "M1130 770 C1040 690 950 620 850 562"], [F, "M700 612 C790 680 880 755 975 835"], [C, "M505 560 L505 790"], [F, "M290 190 C400 190 440 195 505 200"]] },
-  precalentado: { alt: "Calentador precalentado con el serpentín de cobre en un recuadro", n: [[1060, 660], [905, 372], [565, 800], [330, 560], [1235, 345], [842, 268]], f: [[F, "M375 548 C425 525 455 490 490 440"], [C, "M1010 392 C1070 385 1130 372 1190 352"]] },
+  precalentado: { alt: "Calentador precalentado con el serpentín de cobre en un recuadro", n: [[948, 660], [640, 418], [945, 135], [218, 560], [1175, 418], [730, 268]], f: [[F, "M263 548 C313 525 343 490 378 440"], [C, "M900 398 C970 392 1040 398 1120 412"]] },
   heatpipe: { alt: "Colectores en la azotea y cuarto de tanques, con sus partes numeradas", n: [[360, 560], [655, 215], [740, 560], [880, 262], [1205, 815], [893, 880], [868, 770]], f: [[C, "M545 262 C610 225 700 235 758 318"]] },
   baja: { alt: "Colectores no presurizados en una azotea con el tanque en un recuadro", n: [[830, 690], [690, 300], [1140, 205], [1330, 500], [250, 330], [1330, 90]], f: [[C, "M590 470 C620 350 760 230 890 205"], [F, "M1270 372 C1340 480 1330 620 1240 720"]] },
 };

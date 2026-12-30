@@ -57,7 +57,12 @@ def ventana(im,cen,ej,fin,src,borde=9):
     k=max(2*rx/src.shape[1],2*ry/src.shape[0])*2;s=cv2.resize(src,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC);y=(s.shape[0]-4*ry)//2;x=(s.shape[1]-4*rx)//2;s=s[y:y+4*ry,x:x+4*rx]
     msk=np.zeros(lay.shape[:2],np.uint8);cv2.ellipse(msk,c2,(rx*2,ry*2),0,0,360,255,-1,cv2.LINE_AA);cap=lay.copy();cap[c2[1]-2*ry:c2[1]+2*ry,c2[0]-2*rx:c2[0]+2*rx]=s
     a=msk[...,None]/255.;return cv2.resize((lay*(1-a)+cap*a).astype(np.uint8),(W,H),interpolation=cv2.INTER_AREA)
-base=rec(hato,int(200*K),int(200*K),int(1000*K),W=1600);sale('r-precalentado',ventana(base,(330,950),(290,180),(880,470),se))
+so=amplia(pc[90:340,780:1030],'gen')
+base=rec(hato,int(280*K),int(200*K),int(1000*K),W=1600);sale('r-precalentado',ventana(base,(1200,385),(172,172),(850,462),so))
+# controlador completo: se alarga el muro a los lados para que quepa en 4:3
+ko=cv2.imread(HD+'p12-003.png').astype(f32);hk,wk=ko.shape[:2];WK=hk*4//3;x0k=300;tira=ko[:,:80];iz=np.concatenate([tira[:,::-1],tira]*3,1)[:,-x0k:];de=ko[:,::-1][:,:WK-x0k-wk]
+kk=np.concatenate([iz,ko,de],1);bl=cv2.GaussianBlur(kk,(0,0),26);bl2=cv2.GaussianBlur(kk,(0,0),5);xx=np.arange(WK,dtype=f32)
+ai=np.clip((x0k+10-xx)/40,0,1)[None,:,None];ad=np.clip((xx-(x0k+wk-70))/70,0,1)[None,:,None];bi=cv2.GaussianBlur(kk,(0,0),34);gr=np.random.default_rng(3).normal(0,1,kk.shape[:2]).astype(f32);gr=cv2.GaussianBlur(gr,(0,0),3);bi=bi+(gr/gr.std()*7)[...,None];kk=kk*(1-ai)+bi*ai;kk=kk*(1-ad)+bl*ad;sale('r-control',np.clip(kk,0,255).astype(np.uint8),1400)
 # pieza de catálogo sobre fondo con tono
 sg=cv2.imread(F+'v-seguridad.webp').astype(f32)/255;yy,xx=np.mgrid[0:sg.shape[0],0:sg.shape[1]];r_=np.clip(np.hypot((xx-sg.shape[1]*.5)/sg.shape[1],(yy-sg.shape[0]*.45)/sg.shape[0])*1.5,0,1)[...,None]
 sale('v-seguridad',np.clip(sg*(np.array([226,204,190],f32)*(1-r_)+np.array([168,136,112],f32)*r_),0,255).astype(np.uint8),1080)
@@ -72,7 +77,7 @@ def esc(n,im): sale(n,im,1400,80)
 ctl=le(D+'p-control.webp')
 P=pop(rec(pres,0,330,2576));P=ventana(P,(1090,860),(200,150),(830,560),pop(tub[90:1010,560:1760],.35,1200,1200/920));esc('e-presurizado',P)
 esc('e-gravedad',pop(rec(hato,int(100*K),int(75*K),int(1180*K))))
-PC=pop(rec(hato,int(200*K),int(200*K),int(1000*K)));esc('e-precalentado',ventana(PC,(290,835),(254,158),(770,411),pop(se,.3,se.shape[1],se.shape[1]/se.shape[0])))
+PC=pop(rec(hato,int(280*K),int(200*K),int(1000*K)));esc('e-precalentado',ventana(PC,(1095,190),(150,150),(735,403),pop(so,.3,900,1)))
 # heat pipe: colector + cuarto de tanques, separados en diagonal
 A=pop(rec(hp,130,0,1840));T=pop(rec(sala,0,30,2708,2708/3560),.62,900,2708/3560);T=T[:1050] if T.shape[0]>=1050 else T
 o=A.copy();x0=1400-690;tq=cv2.resize(T,(798,1050)) if T.shape[1]!=798 else T;tq=cv2.resize(pop(rec(sala,0,30,2708,2708/3560),.62,798,798/1050),(798,1050))

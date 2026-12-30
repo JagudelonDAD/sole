@@ -85,3 +85,5 @@
 .c-tec li>.c-mar{margin-inline:0}.c-tec .c-mar>img:first-child{width:100%;height:auto;aspect-ratio:18/13;object-fit:cover;border-radius:14px}.c-im small{left:12px;bottom:12px;font-size:13px;padding:3px 12px}
 @media(max-width:860px){.c-pag main .c-gal .c-pan-e{width:26px!important;height:26px!important;inset:auto 7px 7px auto;border-radius:6px}.c-pag main .c-esc .c-pan-e{display:none}.c-duo>a>.c-mar>img:first-child{height:210px}}
 .c-pi{position:relative}
+.c-res [data-op=precalentado] img:first-child{object-position:72% 50%}
+.c-res [data-op] img{mix-blend-mode:normal!important}
