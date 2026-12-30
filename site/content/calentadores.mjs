@@ -7,7 +7,6 @@ export const GARANTIA = "1 año por defectos de fábrica";
 const cc = (v, t) => `<a href="https://creativecommons.org/licenses/${v}/deed.es" target="_blank" rel="noopener">${t}</a>`;
 export const CRED = {
   azotea: `colectores en la azotea, Chris Olszewski, ${cc("by-sa/4.0", "CC BY-SA 4.0")}`,
-  tubo: "tubo por dentro, Rebecca Schmidt, Departamento de Energía de EE. UU., dominio público",
   sala: `cuarto de tanques, Wolfmann, ${cc("by-sa/4.0", "CC BY-SA 4.0")}`,
   ducha: `mezcladora, Wiki LIC, ${cc("by-sa/4.0", "CC BY-SA 4.0")}`,
   placa: `placa plana, Ra Boe, ${cc("by-sa/3.0/de", "CC BY-SA 3.0 DE")}`,
@@ -16,7 +15,7 @@ export const CRED = {
 
 export const EQUIPOS = [
   {
-    id: "presurizado", foto: "r-presurizado", ficha: "foto-presurizado", alt: "Calentador solar presurizado instalado por Grupo SOLE sobre una cubierta", galeria: [["r-pres-tanque", "Tanque y entrada de los tubos"], ["m-tubos", "Remate inferior de los tubos"], ["r-tubo-heat-pipe", "Heat pipe de cobre dentro del tubo", 1], ["v-alivio", "Válvula de alivio sobre el tanque"]], cred: [CRED.tubo], dib: "presurizado", tubos: 20, corto: "Presurizado", nombre: "Calentador solar presurizado", h1: `Calentador solar presurizado`,
+    id: "presurizado", foto: "r-presurizado", ficha: "foto-presurizado", alt: "Calentador solar presurizado instalado por Grupo SOLE sobre una cubierta", galeria: [["r-pres-tanque", "Tanque y entrada de los tubos"], ["m-tubos", "Remate inferior de los tubos"], ["r-tubo-heat-pipe", "Heat pipe de cobre y tubo de vacío"], ["v-alivio", "Válvula de alivio sobre el tanque"]], dib: "presurizado", tubos: 20, corto: "Presurizado", nombre: "Calentador solar presurizado", h1: `Calentador solar presurizado`,
     path: "/calentador-de-agua-solar-presurizado/", pdf: "/wp-content/uploads/2024/11/Calentador-de-agua-solar-presurizado.pdf",
     title: "Calentador solar de agua presurizado 100, 200 y 300 L | Grupo SOLE",
     description: "Calentador solar presurizado con tubos heat pipe: se conecta a la presión de tu red, hasta 6 bar. 100, 200 y 300 litros. Datos técnicos y cotización.",
@@ -67,7 +66,7 @@ export const EQUIPOS = [
     faqs: [["¿En qué se diferencia del presurizado?", "En el presurizado, el agua que usas se guarda en el tanque. En el precalentado, solo pasa por el serpentín y el tanque trabaja sin presión."], ["¿Lo puedo combinar con mi calentador de gas?", "Sí. Queda antes del calentador y le entrega el agua ya tibia. Hay que confirmar que tu calentador acepte agua precalentada."], ["¿Sale siempre a la misma temperatura?", "No. Depende del calor acumulado y del caudal. Una válvula mezcladora mantiene pareja la temperatura en la ducha."]],
   },
   {
-    id: "heatpipe", foto: "r-heat-pipe", ficha: "foto-heat-pipe", ref: 1, alt: "Colectores solares heat pipe en la azotea de un edificio, foto de referencia", galeria: [["r-tubo-heat-pipe", "Heat pipe de cobre dentro del tubo", 1], ["r-tanques", "Tanque de acumulación y tubería aislada", 1], ["p-control", "Controlador de temperatura", 1]], cred: [CRED.azotea, CRED.tubo, CRED.sala], dib: "heatpipe", tubos: 20, corto: "Colector heat pipe", nombre: "Colector solar heat pipe", h1: "Colector solar heat pipe",
+    id: "heatpipe", foto: "r-heat-pipe", ficha: "foto-heat-pipe", ref: 1, alt: "Colectores solares heat pipe en la azotea de un edificio, foto de referencia", galeria: [["r-tubo-heat-pipe", "Heat pipe de cobre y tubo de vacío"], ["r-tanques", "Tanque de acumulación y tubería aislada", 1], ["p-control", "Controlador de temperatura", 1]], cred: [CRED.azotea, CRED.sala], dib: "heatpipe", tubos: 20, corto: "Colector heat pipe", nombre: "Colector solar heat pipe", h1: "Colector solar heat pipe",
     path: `${C}colector-heat-pipe/`, pdf: "/fichas/colector-solar-heat-pipe.pdf",
     title: "Colector solar heat pipe y sistema completo | Grupo SOLE",
     description: "Colector solar heat pipe para hoteles, industria y piscinas, con todo lo que necesita: tanque, bomba, controlador, vaso de expansión y válvulas.",

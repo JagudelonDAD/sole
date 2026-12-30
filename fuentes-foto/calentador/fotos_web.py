@@ -26,7 +26,18 @@ sale('r-presurizado',rec(pres,0,330,2576));sale('r-pres-tanque',rec(pres,0,560,1
 sale('r-no-presurizado',rec(hato,0,0,hato.shape[1],W=1600));sale('r-no-presurizado-2',rec(hato,int(500*K),int(300*K),int(780*K),W=1400),1400)
 sale('r-aux',cv2.imread('aux.png'),1400);sale('r-soporte',cv2.imread('sop1.png'),1400);sale('r-soporte-2',cv2.imread('sop2.png'),1400)
 sale('r-colector-no-presurizado',baja[:,120:2050+0] if 0 else rec(baja,560,0,1929,W=1600));sale('r-baja-detalle',rec(baja,250,640,1060,W=1300),1300)
-sale('r-heat-pipe',rec(hp,130,0,1840,W=1600));sale('r-tubo-heat-pipe',cv2.imread('tubo.png'),1200)
+sale('r-heat-pipe',rec(hp,130,0,1840,W=1600));
+# heat pipe: foto de Julián recortada, sobre su propia instalación desenfocada
+hn=cv2.imread('/home/claude/n/hpn.png');hn[:24,1230:]=255;fl=hn.copy();mk=np.zeros((hn.shape[0]+2,hn.shape[1]+2),np.uint8)
+for sx,sy in((1400,100),(1400,600),(900,250),(900,430),(300,600),(1400,1100),(300,1170),(300,40)): cv2.floodFill(fl,mk,(sx,sy),(0,0,0),(9,9,9),(9,9,9),4|cv2.FLOODFILL_MASK_ONLY|(255<<8)|cv2.FLOODFILL_FIXED_RANGE)
+mk=255-mk[1:-1,1:-1];nn,lb,st,_=cv2.connectedComponentsWithStats(mk);mk=np.where(np.isin(lb,[i for i in range(1,nn) if st[i][4]>20000]),255,0).astype(np.uint8)
+mk=cv2.GaussianBlur(cv2.erode(mk,np.ones((5,5),np.uint8)).astype(f32),(0,0),1.6)[...,None]/255
+fo=cv2.GaussianBlur(rec(pres,300,330,2276,W=1760),(0,0),15).astype(f32)*.92+8
+H_,W_=hn.shape[:2];y_=(1320-H_)//2
+def capa(o,c,a,dx,dy):
+    M=np.float32([[1,0,dx],[0,1,dy]]);C=cv2.warpAffine(c,M,(o.shape[1],o.shape[0]),borderMode=cv2.BORDER_REPLICATE);A=cv2.warpAffine(a,M,(o.shape[1],o.shape[0]));A=A if A.ndim==3 else A[...,None];return o*(1-A)+C*A
+fo=capa(fo,np.zeros_like(hn).astype(f32),cv2.GaussianBlur(mk,(0,0),22)*.45,14,y_+34)
+tub=np.clip(capa(fo,hn.astype(f32)*np.array([.95,.98,1.],f32),mk,0,y_),0,255).astype(np.uint8)[:1310,14:1760];sale('r-tubo-heat-pipe',tub,1400)
 sala=cv2.imread('sala.png');S=4
 sale('r-tanques',rec(sala,0,980,2708,18/13,1200),1200);sale('r-mezcladora',rec(cv2.imread('mezcladora.png'),300,80,3300,18/13,1200),1200)
 sale('r-placa',rec(cv2.imread('placa.png'),30,0,2580,18/13,1200),1200);sale('r-bomba',rec(cv2.imread('bomba.png'),0,0,2412,18/13,1200),1200)
@@ -58,15 +69,15 @@ def pop(im,mez=.62,w=1400,r=4/3,paso=9):
     i=estilo.ilustra(cv2.resize(im,None,fx=1.5,fy=1.5,interpolation=cv2.INTER_CUBIC),paso=paso*1.5,gam=.78,sat=1.55,eps=.36,s=1.5,lin=.7)
     i=cv2.resize(np.clip(i,0,255).astype(np.uint8),(w,h),interpolation=cv2.INTER_AREA);return np.clip(im*(1-mez)+i.astype(f32)*mez,0,255).astype(np.uint8)
 def esc(n,im): sale(n,im,1400,80)
-tub=cv2.imread('tubo.png');ctl=le(D+'p-control.webp')
-P=pop(rec(pres,0,330,2576));P=ventana(P,(1150,865),(200,150),(830,560),pop(tub,.35,1211,1211/908));esc('e-presurizado',P)
+ctl=le(D+'p-control.webp')
+P=pop(rec(pres,0,330,2576));P=ventana(P,(1090,860),(200,150),(830,560),pop(tub[90:1010,560:1760],.35,1200,1200/920));esc('e-presurizado',P)
 esc('e-gravedad',pop(rec(hato,int(100*K),int(75*K),int(1180*K))))
 PC=pop(rec(hato,int(200*K),int(200*K),int(1000*K)));esc('e-precalentado',ventana(PC,(290,835),(254,158),(770,411),pop(se,.3,se.shape[1],se.shape[1]/se.shape[0])))
 # heat pipe: colector + cuarto de tanques, separados en diagonal
 A=pop(rec(hp,130,0,1840));T=pop(rec(sala,0,30,2708,2708/3560),.62,900,2708/3560);T=T[:1050] if T.shape[0]>=1050 else T
 o=A.copy();x0=1400-690;tq=cv2.resize(T,(798,1050)) if T.shape[1]!=798 else T;tq=cv2.resize(pop(rec(sala,0,30,2708,2708/3560),.62,798,798/1050),(798,1050))
 lay=o.copy();lay[:,1400-798:]=tq;msk=np.zeros((1050,1400),np.uint8);cv2.fillPoly(msk,[np.array([(760,0),(1400,0),(1400,1050),(620,1050)])],255,cv2.LINE_AA)
-a=msk[...,None]/255.;o=(o*(1-a)+lay*a).astype(np.uint8);cv2.line(o,(760,-5),(620,1055),(255,255,255),16,cv2.LINE_AA);cv2.line(o,(760,-5),(620,1055),NAR,7,cv2.LINE_AA);ct=pop(ctl[:round(ctl.shape[1]*.8)],.4,700,1/.8);si=cv2.imread(F+'a-sistema.webp');vs=cv2.resize(si[492:690,716:872],None,fx=4,fy=4,interpolation=cv2.INTER_CUBIC);vs=pop(np.clip(vs.astype(f32)/255*np.array([214,190,172],f32),0,255).astype(np.uint8),.4,624,624/792);o=ventana(o,(1062,945),(92,82),(1010,745),vs);o=ventana(o,(1290,935),(105,88),(1140,640),ct);esc('e-heatpipe',o)
+a=msk[...,None]/255.;o=(o*(1-a)+lay*a).astype(np.uint8);cv2.line(o,(760,-5),(620,1055),(255,255,255),16,cv2.LINE_AA);cv2.line(o,(760,-5),(620,1055),NAR,7,cv2.LINE_AA);ct=pop(ctl[:round(ctl.shape[1]*.8)],.4,700,1/.8);si=cv2.imread(F+'a-sistema.webp');vs=cv2.resize(si[492:690,716:872],None,fx=4,fy=4,interpolation=cv2.INTER_CUBIC);vs=pop(np.clip(vs.astype(f32)/255*np.array([214,190,172],f32),0,255).astype(np.uint8),.4,624,624/792);o=ventana(o,(980,945),(92,82),(1010,745),vs);o=ventana(o,(1205,935),(105,88),(1140,640),ct);esc('e-heatpipe',o)
 tk=le('/tmp/ecs/i-520.png');tk=pop(tk,.5,900,tk.shape[1]/tk.shape[0]);ct=pop(ctl[:round(ctl.shape[1]*.8)],.4,700,1/.8)
 Bj=pop(rec(baja,250,60,1840));Bj=ventana(Bj,(1140,205),(230,165),(985,300),tk);Bj=ventana(Bj,(700,150),(130,105),(640,520),ct) if 0 else Bj;esc('e-baja',Bj)
 pj=cv2.imread(HD+'p9-000.png');print('conjunto',pj.shape);esc('e-piscina',pop(pj,.55,1400,pj.shape[1]/pj.shape[0]))
