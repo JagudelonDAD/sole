@@ -39,7 +39,7 @@ def capa(o,c,a,dx,dy):
 fo=capa(fo,np.zeros_like(hn).astype(f32),cv2.GaussianBlur(mk,(0,0),22)*.45,14,y_+34)
 tub=np.clip(capa(fo,hn.astype(f32)*np.array([.95,.98,1.],f32),mk,0,y_),0,255).astype(np.uint8)[:1310,14:1760];sale('r-tubo-heat-pipe',tub,1400)
 sala=cv2.imread('sala.png');S=4
-sale('r-tanques',rec(sala,0,980,2708,18/13,1200),1200);sale('r-mezcladora',rec(cv2.imread('mezcladora.png'),300,80,3300,18/13,1200),1200)
+sale('r-tanques',rec(sala,0,980,2708,18/13,1200),1200);sale('r-mezcladora',cv2.imread('m3.png'),1200)
 sale('r-placa',rec(cv2.imread('placa.png'),30,0,2580,18/13,1200),1200);sale('r-bomba',rec(cv2.imread('bomba.png'),0,0,2412,18/13,1200),1200)
 if not os.path.exists('sol.png'): cv2.imwrite('sol.png',amplia(cv2.imread('sol0.png')[325:672],'x4'))
 sale('v-solenoide',cv2.resize(cv2.imread('sol.png'),(1200,867),interpolation=cv2.INTER_AREA),1200)
