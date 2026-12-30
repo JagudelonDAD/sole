@@ -45,25 +45,18 @@ function header(path) {
 }
 
 const PIE = [
-  ["Consultoría ambiental", "/servicios/"],
-  ["Hidrocarburos", "/sectores/hidrocarburos/"],
-  ["Sectores", "/sectores/"],
-  ["Calentadores solares", "/calentadores-de-agua-solares/"],
-  ["Piscinas", "/climatizacion-solar-de-piscinas/"],
-  ["Mantenimiento de calentadores", "/calentadores-de-agua-solares/mantenimiento/"],
-  ["Energía solar", "/energia-solar/"],
-  ["Autodiagnóstico", "/diagnostico-ambiental/"],
-  ["Recursos", "/recursos/"],
-  ["Nosotros", "/nosotros/"],
-  ["Formulario de contacto", "/contacto/"],
-  ["Privacidad", "/politica-de-privacidad/"],
+  ["Consultoría ambiental", [["Todos los servicios", "/servicios/"], ["Hidrocarburos", "/sectores/hidrocarburos/"], ["Sectores", "/sectores/"], ["Autodiagnóstico", "/diagnostico-ambiental/"]]],
+  ["Energía solar", [["Calentadores solares", "/calentadores-de-agua-solares/"], ["Piscinas", "/climatizacion-solar-de-piscinas/"], ["Mantenimiento de calentadores", "/calentadores-de-agua-solares/mantenimiento/"], ["Proyectos solares", "/energia-solar/"]]],
+  ["Grupo SOLE", [["Nosotros", "/nosotros/"], ["Recursos", "/recursos/"], ["Formulario de contacto", "/contacto/"], ["Privacidad", "/politica-de-privacidad/"]]],
 ];
+/** Enlaces del pie, en tres columnas con título. También los usan las plantillas propias ({{PIE}}). */
+export const pieNav = () => `<nav class="fn" aria-label="Más páginas">${PIE.map(([t, l]) => `<div><p class="ft">${t}</p>${l.map(([n, h]) => `<a href="${h}">${n}</a>`).join("")}</div>`).join("")}</nav>`;
 
 function footer() {
   return `<footer class="n-pie">
   <div class="fm"><img src="/assets/inicio/logo.png" width="68" height="68" alt="" loading="lazy"><p><b>Grupo SOLE</b>Consultoría ambiental y energía solar</p></div>
   <a class="btn btn-signal" href="${wa("Hola Grupo SOLE, quiero más información.")}" target="_blank" rel="noopener" data-wa="footer">Escríbenos por WhatsApp</a>
-  <nav class="fn" aria-label="Más páginas">${PIE.map(([t, h]) => `<a href="${h}">${t}</a>`).join("")}</nav>
+  ${pieNav()}
   <small>© ${new Date().getFullYear()} Grupo SOLE, Colombia.</small>
 </footer>
 <a class="wb" href="${wa("Hola Grupo SOLE, vengo desde su página web y quiero más información.")}" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-wa="flotante"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9l-5.05.9"/><path d="M9 10a.5.5 0 0 0 1 0v-1a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></a>`;
@@ -138,7 +131,7 @@ ${page.noindex ? "" : `<link rel="canonical" href="${url}">`}
 <!-- Etiqueta de Google (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.gtag}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("set","linker",{"domains":["gruposole.com.co"]});gtag("config","${SITE.gtag}");</script>`;
-    return page.plantilla.replace("<!--SEO-->", () => seo).replaceAll("{{ANIO}}", String(new Date().getFullYear()));
+    return page.plantilla.replace("<!--SEO-->", () => seo).replace("{{PIE}}", pieNav).replaceAll("{{ANIO}}", String(new Date().getFullYear()));
   }
   return `<!doctype html>
 <html lang="es-CO">
