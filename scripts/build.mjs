@@ -89,6 +89,8 @@ mkdirSync(DIST, { recursive: true });
 cpSync(STATIC, DIST, { recursive: true });
 writeFileSync(join(DIST, "assets/img/halos.svg"), halos());
 
+const HUELLAS = {};
+const huella = (u) => (HUELLAS[u] ||= createHash("sha1").update(readFileSync(join(STATIC, u))).digest("hex").slice(0, 8));
 const version = createHash("sha1")
   .update(readFileSync(join(STATIC, "assets/css/site.css")))
   .update(readFileSync(join(STATIC, "assets/js/site.js")))
@@ -103,7 +105,8 @@ for (const p of PAGINAS) {
   rutas.add(p.path);
   if (!p.noindex && (p.title.length > 70 || p.description.length > 170))
     console.warn(`  ! SEO largo en ${p.path}: title ${p.title.length}, description ${p.description.length}`);
-  const html = render({ ...p, version });
+  // Cada foto y video lleva la huella de su contenido, para que el navegador no muestre una versión vieja
+  const html = render({ ...p, version }).replace(/\/assets\/calentadores\/[\w-]+\.(?:webp|mp4)/g, (u) => `${u}?v=${huella(u)}`);
   const f = archivoDe(p.path);
   mkdirSync(dirname(f), { recursive: true });
   writeFileSync(f, html);
