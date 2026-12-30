@@ -3,30 +3,6 @@
 1168,
 809
 ],
-"e-baja": [
-1400,
-1050
-],
-"e-gravedad": [
-1400,
-1050
-],
-"e-heatpipe": [
-1400,
-1050
-],
-"e-piscina": [
-1400,
-800
-],
-"e-precalentado": [
-1400,
-1050
-],
-"e-presurizado": [
-1400,
-1050
-],
 "entrada-arte-m": [
 800,
 1012
@@ -194,5 +170,29 @@
 "v-solenoide": [
 1200,
 867
+],
+"video-baja": [
+864,
+1080
+],
+"video-gravedad": [
+864,
+1080
+],
+"video-heatpipe": [
+864,
+1080
+],
+"video-piscina": [
+864,
+1080
+],
+"video-precalentado": [
+864,
+1080
+],
+"video-presurizado": [
+864,
+1080
 ]
 }
